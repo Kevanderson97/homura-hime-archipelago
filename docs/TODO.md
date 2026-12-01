@@ -24,6 +24,18 @@ Working list for the plugin and the world. Newest items first within each sectio
 
 ## To test in the game
 
+- **Early hand-ins on the final 0.4.5 build** (`NpcHandInPatch`): tried in the game one by one (Lever, Nurikabe's Shoe and Hat
+  complete the quest with the objectives cleared and the skipped fights' locations checked; the stuck elevator was freed by
+  talking to the guard again). Not repeated together on the final build: the Flower and Shoe objectives, and the Lever's
+  location payout (that location was already checked in the test save).
+- **The tournament counter** (`TournamentDeskPatch`, `PlayedSteps`, built and deployed): the early hand-in of the Inugami
+  Certificate keeps the tournament (`... is played first`) was not seen in the game; the restore through the counter (round past
+  the tournament, rewards open: talk to the counter, the toast and `... is played again`, the second talk signs up) was not
+  seen either.
+- **The Level 4 Area 4 stalls** (`NpcItemFlagPatch.OperatorOf`): a stall without the certificate should show its "wolfies only"
+  dialog, with the stall's own operator now (all four looked up Ann's). One talk after the fix gave the normal dialog.
+- **The Climax before Chapter 5** (`StageRewardCategoryPatch`): tried in the game with the Climax cleared as the fifth world (the
+  results screen closes and the player can move); not tried with the Climax as the seventh world, where the hub asks for it itself.
 - **The Blue Hexed Doll rule of the Hexed Doll Trio Trap** (noted 2026-11-19, built and deployed but not tried in the game).
   The Blue doll is the C one (`Enemy_CursedDoll_C_Default`, codex `Codex_Enemy_CursedDollBlue`). A trio only goes off while no
   Blue doll is alive: the Blue doll of our own trios is tracked from the spawn (`OurBlueDolls`), a Blue doll of a normal fight is
@@ -55,6 +67,15 @@ Working list for the plugin and the world. Newest items first within each sectio
 - Ship the multiworld generation sweep (`multi_sweep.py`) as an optional tool.
 
 ## Done
+
+### 0.4.5
+
+- **Early hand-ins finish the quest.** `NpcHandInPatch` (Harmony prefix on `PlaymakerEventBridge.TriggerEvent` for the NPCs whose item event reaches a quest step, and a hook in `NpcItemFlagPatch` for the NPCs whose quest step listens to their interaction, `ListenTriggerAction`): the round jumps to the hand-in step with `StopAndUseGameplay` (by list position, not `orderIndex`), the skipped steps fire their start and finish events (missions) and report their fights' and hand-overs' locations, and `PendingEvents` keeps the event until the step listens. "Already gave" tells the quest again, which frees a stuck elevator.
+- **Missions of a quest done early are completed** (`MissionChain`, `MissionChainPatch`): the Level 1 doll and flower quest leaves no objective on the screen.
+- **The tournament is not skipped** (`PlayedSteps`, `TournamentDeskPatch`): an early hand-in does not jump over the tournament step while its rewards are open; the service counter puts a quest that is past it back.
+- **The Climax freeze** (`StageReport.HasReward`): the reward step is skipped for the Climax and the Finale, which have no reward table entry.
+- **The stalls' item check** looks for the NPC's operator from the nearest parent (it used the scene root, and so Ann's).
+- **World: the Elevator Lever is left to the story when Chapter 2 comes first** (`EARLY_MACGUFFINS`, option `skip_early_macguffin_checks`).
 
 ### 0.4.4
 

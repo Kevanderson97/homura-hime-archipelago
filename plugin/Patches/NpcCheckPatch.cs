@@ -62,14 +62,36 @@ internal static class NpcItemFlagPatch
         if (!ApClient.Active || Traverse.Create(__instance).Field("boolVariable").GetValue() is not FsmBool { Name: Flag } flag) return;
 
         var owner = __instance.Fsm?.GameObject;
-        var asker = owner == null ? null : owner.transform.root.GetComponentInChildren(AccessTools.TypeByName("NPCInventoryOperator"), true);
+        var asker = owner == null ? null : OperatorOf(owner.transform);
         if (asker == null) return;
 
-        var has = Traverse.Create(asker).Method("CheckItems_Default").GetValue<bool>();
-        if (!has && Plugin.CfgCountReceived.Value && GiveReceivedItems(asker, owner.name))
-            has = Traverse.Create(asker).Method("CheckItems_Default").GetValue<bool>();
-        if (has != flag.Value) Plugin.Log.LogInfo($"{owner.name}: {Flag} was {flag.Value}, the inventory check says {has}");
-        flag.Value = has;
+        // an exception here would leave the state machine half-way through its state (the player's input stays locked)
+        try
+        {
+            var has = Traverse.Create(asker).Method("CheckItems_Default").GetValue<bool>();
+            if (!has && Plugin.CfgCountReceived.Value && GiveReceivedItems(asker, owner.name))
+                has = Traverse.Create(asker).Method("CheckItems_Default").GetValue<bool>();
+            if (has != flag.Value) Plugin.Log.LogInfo($"{owner.name}: {Flag} was {flag.Value}, the inventory check says {has}");
+            flag.Value = has;
+            if (has) NpcHandInPatch.ItemAccepted(owner.transform);
+        }
+        catch (System.Exception e)
+        {
+            Plugin.Log.LogWarning($"{owner.name}: the item check failed, the game's own answer stands: {e.Message}");
+        }
+    }
+
+    /// <summary>
+    /// The inventory operator of the NPC whose state machine this is: the first one found when searching from the closest parent
+    /// outward. (Searching from the scene root finds another NPC's operator where several NPCs share a root, as the stalls of the
+    /// Level 4 Area 4 festival do.)
+    /// </summary>
+    private static Component OperatorOf(Transform fsm)
+    {
+        var type = AccessTools.TypeByName("NPCInventoryOperator");
+        for (var parent = fsm.parent; parent != null; parent = parent.parent)
+            if (parent.GetComponentInChildren(type, true) is { } found) return found;
+        return null;
     }
 
     /// <summary>

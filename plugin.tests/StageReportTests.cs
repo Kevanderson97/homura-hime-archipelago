@@ -31,6 +31,15 @@ public class StageReportTests
     [InlineData(null, false)]
     public void OnlyChaptersAreChapters(string category, bool chapter) => Assert.Equal(chapter, StageReport.IsChapter(category));
 
+    [Theory]
+    [InlineData("Level5", true)]
+    [InlineData("LevelFinalP1", true)]
+    [InlineData("LevelFinalP0", false)]   // the Climax: no reward table entry, the hub waited for its panel for good
+    [InlineData("LevelFinalP4", false)]
+    [InlineData("Level0", false)]
+    [InlineData(null, false)]
+    public void OnlyTheEightChaptersHaveAClearReward(string category, bool reward) => Assert.Equal(reward, StageReport.HasReward(category));
+
     [Fact]
     public void TheClearedWorldWaitingForItsReportBelongsToTheSave()
     {

@@ -12,6 +12,9 @@ from .test_rules import HomuraHimeLogicBase, scene_location
 FLOWER = "Pretty Little Flower"
 FLOWER_LOCATION = "Level 1 Area 1: Pretty Little Flower"
 FLOWER_EVENT = "Pretty Little Flower (from the story)"
+LEVER = "Elevator Lever"
+LEVER_LOCATION = "Level 2 Area 1: Elevator Lever"
+LEVER_EVENT = "Elevator Lever (from the story)"
 
 
 def real_items_named(multiworld, player, name):
@@ -47,6 +50,12 @@ class TestChapterOneFirst(HomuraHimeLogicBase):
 
     def test_the_option_reaches_the_slot_data(self):
         self.assertTrue(self.world.fill_slot_data()["skip_early_macguffin_checks"])
+
+    def test_the_lever_stays_shuffled_when_chapter_one_is_first(self):
+        names = {loc.name for loc in self.multiworld.get_locations(self.player)}
+        self.assertIn(LEVER_LOCATION, names)
+        self.assertNotIn(LEVER_EVENT, names)
+        self.assertEqual(1, len(real_items_named(self.multiworld, self.player, LEVER)))
 
 
 class TestOptionOff(HomuraHimeLogicBase):
@@ -98,3 +107,34 @@ class TestChapterOneFirstInAShuffledSetup(HomuraHimeLogicBase):
         names = {loc.name for loc in self.multiworld.get_locations(self.player)}
         self.assertNotIn(FLOWER_LOCATION, names)
         self.assertEqual([], real_items_named(self.multiworld, self.player, FLOWER))
+
+
+class TestChapterTwoFirst(HomuraHimeLogicBase):
+    """With Chapter 2 as the first world, its Elevator Lever is left to the story, and the Flower is shuffled."""
+    options = {"level_order": "full"}
+
+    def setUp(self):
+        for seed in range(1, 400):
+            self.multiworld = setup_multiworld(HomuraHimeWorld, seed=seed, options=self.options)
+            if self.multiworld.worlds[1].order[0] == "Level2":
+                break
+        self.player = 1
+        self.world = self.multiworld.worlds[1]
+
+    def test_the_lever_is_not_a_location_or_an_item(self):
+        self.assertEqual("Level2", self.world.order[0])
+        names = {loc.name for loc in self.multiworld.get_locations(self.player)}
+        self.assertNotIn(LEVER_LOCATION, names)
+        self.assertEqual([], real_items_named(self.multiworld, self.player, LEVER))
+
+    def test_the_story_hands_it_over_in_the_logic_at_the_start_of_the_chapter(self):
+        event = self.multiworld.get_location(LEVER_EVENT, self.player)
+        self.assertIsNone(event.address)
+        self.assertEqual(LEVER, event.item.name)
+        self.assertEqual("Level2_Area_1_Entrance", event.parent_region.name)
+
+    def test_the_flower_stays_an_item_and_a_location(self):
+        names = {loc.name for loc in self.multiworld.get_locations(self.player)}
+        self.assertIn(FLOWER_LOCATION, names)
+        self.assertNotIn(FLOWER_EVENT, names)
+        self.assertEqual(1, len(real_items_named(self.multiworld, self.player, FLOWER)))

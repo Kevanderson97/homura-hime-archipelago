@@ -69,17 +69,26 @@ internal static class StageRewardCategoryPatch
 
     private static bool Prepare() => TargetMethod() != null && StageReportPatchesAvailable.Yes;
 
-    private static void Prefix(object __instance, out object[] __state)
+    private static readonly MethodInfo Finish = AccessTools.Method(AccessTools.TypeByName("StageResultRewardAction"), "DoFinish");
+
+    private static bool Prefix(object __instance, out object[] __state)
     {
         __state = StageReportSwap.Swap(__instance);
 
         // a chapter's reward ends the "just cleared" state, whether or not the hub asked for the right chapter
         var pending = ApClient.Active ? ApClient.State?.PendingReport : null;
-        if (pending != null && StageReport.IsChapter(StageReportSwap.Shown(__instance)))
+        var shown = StageReportSwap.Shown(__instance);
+        if (pending != null && StageReport.IsChapter(shown))
         {
             ApClient.State.PendingReport = null;
             ApClient.State.Save();
         }
+
+        // the Climax has no reward: the vanilla action would wait for a reward panel that never opens (the player could not move)
+        if (!ApClient.Active || !StageReport.IsChapter(shown) || StageReport.HasReward(shown) || Finish == null) return true;
+        Plugin.Log.LogInfo($"{shown} has no clear reward: the reward step is skipped");
+        Finish.Invoke(__instance, null);
+        return false;
     }
 
     private static void Postfix(object[] __state) => StageReportSwap.Restore(__state);

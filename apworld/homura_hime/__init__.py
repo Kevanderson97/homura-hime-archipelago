@@ -190,8 +190,9 @@ SHUFFLE_GROUPS = {
 
 # Skip Early Macguffin Checks: the key item that the story hands over at the start of the first world, by that world's
 # id: the location key (not in play with the option on) and the item (not in the pool then; the logic gets it as an
-# event instead).
-EARLY_MACGUFFINS = {"Level1": [("handover/flower", "Pretty Little Flower")]}
+# event instead). Chapter 1 has the Pretty Little Flower, Chapter 2 the Elevator Lever.
+EARLY_MACGUFFINS = {"Level1": [("handover/flower", "Pretty Little Flower")],
+                    "Level2": [("handover/launcher", "Elevator Lever")]}
 LOCATION_REGION = {loc["key"]: loc["region"] for loc in LOCATIONS}
 
 # Chapters 6, 7 and 8: the goal "return_all_soul_cores" opens the Finale once these are cleared.
@@ -394,7 +395,7 @@ class HomuraHimeWorld(World):
 
     def _early_macguffins(self) -> list[tuple[str, str]]:
         """(location key, item name) of the key item the story hands over at the start of the first world, when the
-        option leaves it to the story (it only exists for a first world that has one: Chapter 1)."""
+        option leaves it to the story (only a first world that has one: Chapter 1 or Chapter 2)."""
         if not self.options.skip_early_macguffin_checks:
             return []
         return EARLY_MACGUFFINS.get(self.order[0], [])

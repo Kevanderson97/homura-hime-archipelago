@@ -216,11 +216,12 @@ class ShuffleKeyItems(DefaultOnToggle):
 
 
 class SkipEarlyMacguffinChecks(DefaultOnToggle):
-    """On: when Chapter 1 is the first world you play, the Pretty Little Flower is left to the story. It is not an item
-    of the multiworld and its hand-over in Level 1 Area 1 is not a location: you get the Flower the way the base game
-    gives it, and the logic counts on it from the start of the chapter. It has no effect when another world comes first
-    (a randomized order, or the first world of a freeform key setup). Off: the Flower is an item like the other key
-    items, and its hand-over is a location."""
+    """On: the key item that the story hands over at the start of the first world you play is left to the story: the
+    Pretty Little Flower when Chapter 1 is first, the Elevator Lever when Chapter 2 is first (a randomized order, or a
+    freeform key setup that starts there). It is not an item of the multiworld and its hand-over is not a location: you
+    get it the way the base game gives it, and the logic counts on it from the start of the chapter. Every other key
+    item stays shuffled, and so do these two when another world comes first. Off: all of them are items, and their
+    hand-overs are locations."""
     display_name = "Skip Early Macguffin Checks"
 
 
