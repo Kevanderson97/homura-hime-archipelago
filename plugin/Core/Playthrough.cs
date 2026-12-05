@@ -20,6 +20,9 @@ internal sealed class Playthrough
     [JsonProperty] public bool TutorialDone;
     [JsonProperty] public HashSet<string> CompletedSubChapters = new();
 
+    /// <summary>Cleared chapters whose saved data was wiped when one of their areas was entered again (see <see cref="ReplayReset"/>).</summary>
+    [JsonProperty] public HashSet<string> ReplayedChapters = new();
+
     /// <summary>Received items the game could not take (see ItemGranter); tried again after the next load.</summary>
     [JsonProperty] public List<UnresolvedItem> Unresolved = new();
 

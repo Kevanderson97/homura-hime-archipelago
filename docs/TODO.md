@@ -24,6 +24,7 @@ Working list for the plugin and the world. Newest items first within each sectio
 
 ## To test in the game
 
+- **The replay wipe** (`ReplayWipe`, 0.4.6, tried in the game for Levels 2 and 3 on a player's save): not tried for the final chapters (they are wiped by their own name, `LevelFinalP1` and so on, where the game wipes all of them as `LevelFinal`; the data names are not known to match), and the wiped chapter's pickups and chests were not compared before and after. A pickup that was collected comes back.
 - **Early hand-ins on the final 0.4.5 build** (`NpcHandInPatch`): tried in the game one by one (Lever, Nurikabe's Shoe and Hat
   complete the quest with the objectives cleared and the skipped fights' locations checked; the stuck elevator was freed by
   talking to the guard again). Not repeated together on the final build: the Flower and Shoe objectives, and the Lever's
@@ -67,6 +68,12 @@ Working list for the plugin and the world. Newest items first within each sectio
 - Ship the multiworld generation sweep (`multi_sweep.py`) as an optional tool.
 
 ## Done
+
+### 0.4.6
+
+- **Client-only release** (the world only changes its version number).
+- **A cleared chapter is wiped the first time it is entered again from outside** (`ReplayWipe`, `ReplayReset`, called from `TeleportPatch`, so it covers the Chapter Select, the pause menu's travel list and doors): `SaveController.EndGameClearSave(chapter, LevelCycle)` and `GameplayRoundHandler.StartNewChapterRun()`, as the game's `ChapterPortalDataItemAction` does. Once per chapter and save (`Playthrough.ReplayedChapters`); a continued save and moving inside the chapter do not wipe. The wipe clears the whole `GameData` of the chapter (pickups, chests, quest state) and the mission data.
+- **Player lock released when its holder is switched off** (`InputLockRescue`, `LockWatch`, 60 frames of grace): a save loaded into a level whose intro round was already passed left the lock held by a round that the game had switched off.
 
 ### 0.4.5
 

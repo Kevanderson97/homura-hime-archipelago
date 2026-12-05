@@ -50,6 +50,9 @@ internal sealed class SessionState
     /// <summary>Sub-chapter keys the player has moved on from (see ChapterAccess).</summary>
     [JsonProperty] public HashSet<string> CompletedSubChapters = new();
 
+    /// <summary>Cleared chapters whose saved data was wiped when one of their areas was entered again (see <see cref="ReplayReset"/>).</summary>
+    [JsonProperty] public HashSet<string> ReplayedChapters = new();
+
     /// <summary>Received items the game could not take; tried again after the next load.</summary>
     [JsonProperty] public List<UnresolvedItem> Unresolved = new();
 
@@ -128,6 +131,7 @@ internal sealed class SessionState
         PendingReport = PendingReport,
         TutorialDone = TutorialDone,
         CompletedSubChapters = new HashSet<string>(CompletedSubChapters),
+        ReplayedChapters = new HashSet<string>(ReplayedChapters),
         Unresolved = Unresolved.ToList(),
     };
 
@@ -142,6 +146,7 @@ internal sealed class SessionState
         PendingReport = playthrough.PendingReport;
         TutorialDone = playthrough.TutorialDone;
         CompletedSubChapters = new HashSet<string>(playthrough.CompletedSubChapters);
+        ReplayedChapters = new HashSet<string>(playthrough.ReplayedChapters ?? new HashSet<string>());
         Unresolved = playthrough.Unresolved.ToList();
         Save();
         Items.ItemGranter.Recheck();

@@ -45,6 +45,9 @@ internal static class TeleportPatch
         // SoulCoreGate; this catches the Chapter Select and every automatic change of scene)
         if (SoulCoreGate.Blocks(key)) return false;
 
+        // entering a cleared chapter again starts it from scratch, as the ending would have left it (a continued save keeps its state)
+        if (!LoadsASave(UnityEngine.SceneManagement.SceneManager.GetActiveScene().name)) ReplayWipe.OnTeleport(__0);
+
         ChapterAccess.OnPortalUsed(key);
         return true;
     }
