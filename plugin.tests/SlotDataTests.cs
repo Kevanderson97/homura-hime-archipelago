@@ -76,7 +76,9 @@ public class SlotDataTests
     [InlineData("0.1.0", false)]
     [InlineData("0.3.4", false)] // eight worlds in the order, the climax was part of Chapter 6
     [InlineData("0.0.9", false)]
-    [InlineData("0.5.0", false)]
+    [InlineData("0.5.0", true)]
+    [InlineData("0.5.3", true)]
+    [InlineData("0.6.0", false)]
     [InlineData("1.0.0", false)]
     [InlineData("garbage", false)]
     public void OnlySupportedWorldVersionsCanBePlayed(string version, bool supported)

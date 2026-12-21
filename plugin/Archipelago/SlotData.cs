@@ -17,7 +17,7 @@ internal sealed class SlotData
     /// The world versions this plugin understands (major.minor); patch versions never change the slot data. Worlds
     /// before 0.3 have no Konpeito items in the pool, while this plugin takes the vanilla Konpeito payouts away.
     /// </summary>
-    internal static readonly (int Major, int Minor) OldestWorld = (0, 4), NewestWorld = (0, 4);
+    internal static readonly (int Major, int Minor) OldestWorld = (0, 4), NewestWorld = (0, 5);
 
     /// <summary>The first world version whose seeds hold the Soul Cores.</summary>
     internal static readonly Version FirstWorldWithSoulCores = new(0, 4, 1);
