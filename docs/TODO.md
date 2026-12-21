@@ -78,6 +78,7 @@ Working list for the plugin and the world. Newest items first within each sectio
 - **The 22 Chapter 3 Demonic Realm room locations are legacy** (`legacy` and `paid_with` in `data/locations.json`, `Catalog.LegacyDue`, `LegacyPayout`): not in new seeds, paid to old seeds when the realm fight (BI01/BI02) is checked.
 - **A fight skipped by a hand-in is marked as passed in the results** (`EncounterResult.MarkPerfect`, called from `ReportFights`).
 - The shop-repair tests moved to seed 72 (a rename changes which seeds need a repair).
+- **The festival stalls' hand-over** (`StallGate.EnsureTreat`, `StallGatePatch`, `StallTextPatch`, `StallBuyPatch`): a stall whose HandOver list is empty gets the treat of its shop list while `stall/festival` is open (the game fills the list only when the whole inventory is empty). While the tournament round has not reached `Gameplay_購買禮物`, a stall refuses the certificate with a line of its own after "buy" and takes nothing. Tried in the game on a clean 0.5.0 seed: the refusal, then the treat and the location check after the tournament.
 
 ### 0.4.6
 

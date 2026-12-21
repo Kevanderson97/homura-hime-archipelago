@@ -68,6 +68,8 @@ internal static class NpcItemFlagPatch
         // an exception here would leave the state machine half-way through its state (the player's input stays locked)
         try
         {
+            StallGate.Reset(); // a new talk starts with the stall's own lines
+            StallGate.EnsureTreat(asker);
             var has = Traverse.Create(asker).Method("CheckItems_Default").GetValue<bool>();
             if (!has && Plugin.CfgCountReceived.Value && GiveReceivedItems(asker, owner.name))
                 has = Traverse.Create(asker).Method("CheckItems_Default").GetValue<bool>();

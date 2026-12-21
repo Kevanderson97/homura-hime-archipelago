@@ -113,6 +113,21 @@ internal static class NpcHandInPatch
         return moved;
     }
 
+    /// <summary>True when a quest round of the scene has the step <paramref name="stepName"/> and has not reached it yet.</summary>
+    internal static bool StepNotReached(string stepName)
+    {
+        if (RoundType == null || RoundIndex == null || RoundSteps == null) return false;
+        foreach (var found in UnityEngine.Object.FindObjectsByType(RoundType, FindObjectsSortMode.None))
+        {
+            if (found is not MonoBehaviour round || RoundSteps.GetValue(round) is not IList steps) continue;
+            for (var i = 0; i < steps.Count; i++)
+                if (steps[i] is MonoBehaviour step && step.name == stepName)
+                    return (int)RoundIndex.GetValue(round) < i;
+        }
+
+        return false;
+    }
+
     private static System.Collections.Generic.IEnumerable<string> NamesAbove(Transform t)
     {
         for (; t != null; t = t.parent) yield return t.name;
