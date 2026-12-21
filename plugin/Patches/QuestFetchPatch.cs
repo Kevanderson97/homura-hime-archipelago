@@ -62,6 +62,7 @@ internal static class QuestFetchPatch
                 var round = Traverse.Create(fight);
                 round.Method("Finish").GetValue();
                 round.Field("OnFinishEvent").GetValue<UnityEvent>()?.Invoke();
+                EncounterResult.MarkPerfect(fight); // the results screen must not show the skipped fight as missed
             }
             catch (Exception e)
             {

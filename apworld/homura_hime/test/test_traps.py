@@ -52,7 +52,7 @@ def test_many_traps_generate_with_every_filler_local():
 
 
 class TestTrapsGiveWayWithoutOptionalLocations(HomuraHimeLogicBase):
-    """With 78 fewer locations the traps are the optional group that gives way when the Konpeito target needs room."""
+    """With 56 fewer locations the traps are the optional group that gives way when the Konpeito target needs room."""
     options = {"optional_locations": False, "minimum_konpeito": 1000000}
 
     def test_only_a_few_are_left(self):

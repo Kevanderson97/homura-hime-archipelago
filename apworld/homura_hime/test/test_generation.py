@@ -88,15 +88,15 @@ class KonpeitoPoolTestBase(HomuraHimeTestBase):
 
 
 class TestWithoutOptionalLocationsTheKonpeitoTargetIsLower(KonpeitoPoolTestBase):
-    """The optional fights still pay Konpeito in the game (at least 1000 each), so with 78 fewer places in the pool,
-    45 of them fights, the target is 45,000 lower, and the Full Heal / Ultimate Charge filler and the Dango keep their
+    """The optional fights still pay Konpeito in the game (at least 1000 each), so with 56 fewer places in the pool,
+    23 of them fights, the target is 23,000 lower, and the Full Heal / Ultimate Charge filler and the Dango keep their
     room (without traps: they take room too, see TestTrapsGiveWayWithoutOptionalLocations)."""
     options = {"optional_locations": False, "puffer_swarm_traps": 0, "hexed_doll_trio_traps": 0}
 
-    def test_the_target_is_45000_lower(self):
+    def test_the_target_is_23000_lower(self):
         total = sum(self.konpeito())
-        self.assertGreaterEqual(total, 505000)
-        self.assertLess(total, 505000 + 30000)  # raised pieces overshoot the target by less than a piece
+        self.assertGreaterEqual(total, 527000)
+        self.assertLess(total, 527000 + 30000)  # raised pieces overshoot the target by less than a piece
 
     def test_the_filler_is_kept_where_the_target_fits(self):
         self.assertEqual(self.count("Special Hanami Dango"), 15)
@@ -109,7 +109,7 @@ class TestWithoutOptionalLocationsTheKonpeitoTargetIsLower(KonpeitoPoolTestBase)
 
 class TestWithoutOptionalLocationsAndTheHighestTarget(KonpeitoPoolTestBase):
     """Where lowering the target is not enough, the filler gives way step by step (the pieces may grow to 30000 only
-    where that is still not enough, which the 78 fewer locations never need: the highest target fits without them)."""
+    where that is still not enough, which the 56 fewer locations never need: the highest target fits without them)."""
 
     options = {
         "optional_locations": False,
@@ -185,7 +185,7 @@ class TestNonLocalGroupThatIsNotShuffled(HomuraHimeTestBase):
 
 
 class TestDangoGivesWayToFewLocations(HomuraHimeTestBase):
-    """Without optional locations (78 fewer locations) the most Dango may not fit; the count is lowered instead of
+    """Without optional locations (56 fewer locations) the most Dango may not fit; the count is lowered instead of
     the generation of every player's game stopping, and the Senbei the shops cost keep their room."""
     options = {"optional_locations": False, "dango_count": 99, "senbei_count": 80}
 
@@ -229,7 +229,15 @@ class TestEncounterClears(HomuraHimeTestBase):
 
     def test_encounter_locations_present(self):
         names = self.location_keys()
-        self.assertEqual(len([n for n in names if n.startswith("encounter/")]), 110)
+        # 110 fights in the data, less the 22 Demonic Realm rooms of Chapter 3 (legacy: not fights of their own)
+        self.assertEqual(len([n for n in names if n.startswith("encounter/")]), 88)
+
+    def test_the_demonic_realm_rooms_are_not_locations_any_more(self):
+        names = self.location_keys()
+        self.assertEqual([n for n in names if "/Room" in n], [])
+        # the fights that are real stay: the realms' own fights
+        self.assertIn("encounter/Level_3_Ikai_Part1_Main/BI01", names)
+        self.assertIn("encounter/Level_3_Ikai_Part2_Main/BI02", names)
 
 
 class TestOptionalLocationsAvoidImportantItems(HomuraHimeTestBase):

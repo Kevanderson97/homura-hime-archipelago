@@ -61,6 +61,10 @@ internal sealed class LocationRecord
     [JsonProperty("chain")] public string Chain;
     /// <summary>Senbei locations: "map" (lying around) or "settlement" (handed out when an encounter ends).</summary>
     [JsonProperty("senbei_type")] public string SenbeiType;
+    /// <summary>A location that new seeds do not have (it could never be checked, see <see cref="PaidWith"/>); old seeds still contain it.</summary>
+    [JsonProperty("legacy")] public bool Legacy;
+    /// <summary>Legacy locations: the key of the location whose check pays this one (the fight of the realm that the room is in).</summary>
+    [JsonProperty("paid_with")] public string PaidWith;
 }
 
 internal static class Catalog
@@ -157,6 +161,14 @@ internal static class Catalog
 
     private static bool VanillaContains(LocationRecord loc, string definition) =>
         loc.Vanilla != null && loc.Vanilla.Split(';').Select(part => part.Trim()).Contains(definition);
+
+    /// <summary>
+    /// The legacy locations of the connected slot that are due: not checked yet, while the location that pays them is (the Demonic
+    /// Realm rooms of Chapter 3, paid by the realm's own fight). A new seed has none of them, so this is empty for it.
+    /// </summary>
+    internal static List<LocationRecord> LegacyDue(System.Func<long, bool> isChecked) =>
+        Active().Where(loc => loc.Legacy && loc.PaidWith != null && !isChecked(loc.Id)
+                              && LocationsByKey.TryGetValue(loc.PaidWith, out var payer) && IsActive(payer) && isChecked(payer.Id)).ToList();
 
     /// <summary>The encounter location of the battle round with this scene and parent-name chain, or null.</summary>
     internal static LocationRecord Encounter(string scene, string chain)

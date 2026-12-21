@@ -133,6 +133,54 @@ public class CatalogTests : IClassFixture<CatalogTests.Fixture>
         }
     }
 
+    private const string RealmOneFight = "encounter/Level_3_Ikai_Part1_Main/BI01";
+    private const string RealmTwoFight = "encounter/Level_3_Ikai_Part2_Main/BI02";
+
+    [Fact]
+    public void TheRoomsOfTheDemonicRealmsAreLegacyLocationsPaidByTheFightOfTheirRealm()
+    {
+        var legacy = AllLocations().Where(l => l.Legacy).ToList();
+        Assert.Equal(22, legacy.Count);
+        Assert.Equal(9, legacy.Count(l => l.PaidWith == RealmOneFight));
+        Assert.Equal(13, legacy.Count(l => l.PaidWith == RealmTwoFight));
+        foreach (var room in legacy)
+        {
+            Assert.Matches(@"/Room\d+$", room.Key);
+            Assert.False(Catalog.Location(room.PaidWith)?.Legacy ?? true, room.Key); // the payer is a real, current location
+        }
+    }
+
+    [Fact]
+    public void ARealmsRoomsAreDueOnceItsFightIsChecked()
+    {
+        var all = AllLocations().ToList();
+        var fight1 = all.First(l => l.Key == RealmOneFight);
+        var fight2 = all.First(l => l.Key == RealmTwoFight);
+        var rooms1 = all.Where(l => l.PaidWith == RealmOneFight).ToList();
+        var rooms2 = all.Where(l => l.PaidWith == RealmTwoFight).ToList();
+        try
+        {
+            // a seed from before the change: its slot holds the rooms
+            Catalog.SetSlotLocations(all.Select(l => l.Id));
+            Assert.Empty(Catalog.LegacyDue(_ => false));                                    // nothing checked: nothing due
+            Assert.Equal(rooms1.Count, Catalog.LegacyDue(id => id == fight1.Id).Count);      // the fight of Realm 1 pays its rooms...
+            Assert.All(Catalog.LegacyDue(id => id == fight1.Id), room => Assert.Equal(RealmOneFight, room.PaidWith)); // ...and only those
+            Assert.Equal(rooms1.Count + rooms2.Count, Catalog.LegacyDue(id => id == fight1.Id || id == fight2.Id).Count);
+
+            // a room that was checked already is not due again
+            var checkedRoom = rooms1[0].Id;
+            Assert.Equal(rooms1.Count - 1, Catalog.LegacyDue(id => id == fight1.Id || id == checkedRoom).Count);
+
+            // a new seed does not have the rooms: nothing is due, whatever is checked
+            Catalog.SetSlotLocations(all.Where(l => !l.Legacy).Select(l => l.Id));
+            Assert.Empty(Catalog.LegacyDue(_ => true));
+        }
+        finally
+        {
+            Catalog.SetSlotLocations(null);
+        }
+    }
+
     [Fact]
     public void LocationsHaveTheFieldsTheirHooksNeed()
     {

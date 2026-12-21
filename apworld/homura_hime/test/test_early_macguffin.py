@@ -10,10 +10,10 @@ from ..game_data import DASH_SKILLS
 from .test_rules import HomuraHimeLogicBase, scene_location
 
 FLOWER = "Pretty Little Flower"
-FLOWER_LOCATION = "Level 1 Area 1: Pretty Little Flower"
+FLOWER_LOCATION = "Chapter 1 Area 1: Pretty Little Flower"
 FLOWER_EVENT = "Pretty Little Flower (from the story)"
 LEVER = "Elevator Lever"
-LEVER_LOCATION = "Level 2 Area 1: Elevator Lever"
+LEVER_LOCATION = "Chapter 2 Area 1: Elevator Lever"
 LEVER_EVENT = "Elevator Lever (from the story)"
 
 

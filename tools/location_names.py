@@ -7,6 +7,12 @@ The names are generated from the key and the data in the location record, with t
 """
 import re
 
+from encounter_names import chapter_of, encounter_name, place_of, reward_name
+
+# Hub events that only happen after some chapters are cleared (the apworld's HUB_CLEARS_REQUIRED)
+HUB_AFTER_CHAPTERS = {"handover/desire_circle": 1}
+FIGHT_REWARDS = ("trial", "ambush_chest", "ambush_reward", "head_chase", "tournament")
+
 CHAPTER_OF_FINAL = {"P0": "Climax", "P1": "Chapter 6", "P2": "Chapter 7", "P3": "Chapter 8", "P4": "Finale"}
 
 
@@ -76,10 +82,10 @@ def typed_item_name(definition, localized):
 
 
 def chapter_label(chapter_id):
-    """"Level1" -> "Level 1", "LevelFinalP2" -> "Chapter 7"."""
+    """"Level1" -> "Chapter 1", "LevelFinalP2" -> "Chapter 7"."""
     m = re.fullmatch(r"Level(\d)", chapter_id)
     if m:
-        return f"Level {m.group(1)}"
+        return f"Chapter {m.group(1)}"
     return CHAPTER_OF_FINAL[chapter_id.replace("LevelFinal", "")]
 
 
@@ -101,7 +107,7 @@ def location_name(rec, localized):
     """The readable name of one location record (see data/locations.json)."""
     name = base_location_name(rec, localized)
     part = rec["key"].partition("#")[2]
-    if part and rec["category"] in ("stage_clear", "tournament", "trial"):
+    if part and rec["category"] == "stage_clear":
         return f"{name} (Part {part})"  # the later parts of a reward screen that hands out several things
     return name
 
@@ -109,30 +115,33 @@ def location_name(rec, localized):
 def base_location_name(rec, localized):
     key, category = rec["key"], rec["category"]
     tail = key.split("/", 1)[1]  # the key without its category prefix: "chest/<scene>/2" -> "<scene>/2"
-    if category in ("stage_clear", "tournament", "trial"):
+    if category == "stage_clear":
         tail = tail.partition("#")[0]  # the parts of one reward screen are named alike (assign_names numbers them)
     scene = rec.get("scene")
-    place = scene_label(scene) if scene else None
+    scene_place = scene_label(scene) if scene else None
+    # "Chapter 2 Area 3": the chapter and the place of the area in the chapter select (not the game's own numbers)
+    place = None
+    if scene and rec["region"] != "Hub" and category in ("chest", "senbei", "stall", "handover", "encounter"):
+        place = f"{chapter_of(rec['region'])} {place_of(rec['region'], scene_place)}".strip()
 
     if category == "chest":
-        return f"{place}: Chest {tail.rsplit('/', 1)[1]}"
-    if category == "ambush_chest":
-        return f"{place}: Ambush Chest ({ambush_code(tail)})"
-    if category == "ambush_reward":
-        return f"{place}: Ambush Reward ({ambush_code(tail)})"
-    if category == "head_chase":
-        return f"{chapter_label(tail)}: Kushinada Head Chase"
+        return f"{place}: Chest"  # numbered by assign_names
+    if category in FIGHT_REWARDS:
+        return reward_name(rec, scene_place or "")
     if category == "senbei":
-        index = tail.rsplit("/", 1)[1]
         if rec.get("senbei_type") == "settlement":
-            return f"{place}: Encounter Reward Senbei {index}"
-        return f"{place}: Senbei {index}"
+            return f"{place}: Encounter Reward Senbei"
+        return f"{place}: Senbei"
     if category == "journal":
-        return f"Journal: {note_name(tail, localized)}"
+        return "Journal: " + re.sub(r"^Level (\d)", r"Chapter \1", note_name(tail, localized))
     if category == "shop":
         definition, _, stage = tail.partition("#")
         name = typed_item_name(definition, localized)
-        return f"Shop: {name} ({stage})" if stage else f"Shop: {name}"
+        name = f"Shop: {name} ({stage})" if stage else f"Shop: {name}"
+        # the merchant shows the slot only once this many chapters are cleared
+        # (the Climax is the sixth world, between Chapter 5 and Chapter 6)
+        after = {0: "", 6: "post-Climax"}.get(rec["tier"], f"post-Chapter {rec['tier']}")
+        return f"{name} ({after})" if after else name
     if category == "stage_clear":
         return f"{chapter_label(tail)} Clear Reward"
     if category == "soul_core":
@@ -140,20 +149,24 @@ def base_location_name(rec, localized):
         return f"Hub: Soul Core ({ordinal} World Cleared)"
     if category == "harumi":
         return f"Harumi: Stage {tail}"
-    if category == "tournament":
-        return "Tournament Reward"
     if category == "stall":
-        return "Festival Stall Treat"
+        return f"{place}: Festival Stall Treat"
     if category == "tutorial_clear":
         return "Tutorial Clear Reward"
-    if category == "trial":
-        return f"{place}: Glitched Spirit Trial {tail[2:]}"
     if category == "handover":
         vanilla = rec["vanilla"].split(";")[0].strip()
-        return f"{place}: {typed_item_name(vanilla, localized)}"
+        item = typed_item_name(vanilla, localized)
+        if vanilla not in localized:
+            item = re.sub(r"(?<=[a-z])(?=[A-Z])", " ", item)  # "TransformationAbility"
+        if key in HUB_AFTER_CHAPTERS:  # handed over in the hub, once enough chapters are cleared
+            return f"Hub (post-Chapter {HUB_AFTER_CHAPTERS[key]}): {item}"
+        return f"{place}: {item}"
     if category == "encounter":
-        label = tail.rsplit("/", 1)[1]
-        return f"{place}: Fight" if label == "main" else f"{place}: Encounter {label}"
+        named = encounter_name(rec, place)
+        if named:
+            return named
+        label = tail.rsplit("/", 1)[1]  # the legacy dungeon rooms
+        return f"{place}: Encounter {label}"
     raise ValueError("no readable name for " + key)
 
 
@@ -161,6 +174,26 @@ def assign_names(locations, localized):
     """Adds a unique readable "name" to every location record (a repeated name gets " (2)", " (3)", ... appended)."""
     seen = {}
     for rec in locations:
-        name = location_name(rec, localized)
+        rec["name"] = location_name(rec, localized)
+    number_pickups(locations)
+    for rec in locations:
+        name = rec["name"]
         count = seen[name] = seen.get(name, 0) + 1
         rec["name"] = name if count == 1 else f"{name} ({count})"
+
+
+def natural(text):
+    """A sort key that puts "Area_2" before "Area_10"."""
+    return [int(p) if p.isdigit() else p for p in re.split(r"(\d+)", text)]
+
+
+def number_pickups(locations):
+    """The chests and Senbei of one place are numbered from 1 ("Chapter 2 Area 3: Chest 2"), over all the scenes of it."""
+    groups = {}
+    for rec in locations:
+        if rec["category"] in ("chest", "senbei"):
+            groups.setdefault(rec["name"], []).append(rec)
+    for name, recs in groups.items():
+        recs.sort(key=lambda rec: natural(rec["key"].split("/", 1)[1]))
+        for number, rec in enumerate(recs, 1):
+            rec["name"] = f"{name} {number}"

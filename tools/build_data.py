@@ -14,6 +14,8 @@ has it spread over scripts and scenes. The script is deterministic: running it t
 
 A location is a dict with a stable `key` ("chest/Level_2_Area_5_Main/1"), a readable `name`, a `category`, a `region`
 and the `vanilla` reward (what the unmodified game gives there, ";"-separated), plus category specific fields.
+A location that the world no longer creates stays in the file with `"legacy": true`, because seeds made while it existed still
+hold it; `paid_with` is then the key of the location whose check the plugin pays it with (see the Demonic Realm rooms below).
 """
 import json
 import os
@@ -342,6 +344,18 @@ for r in sorted((r for r in load("battlerounds.json") if r["type"] == "BattleRou
     if OPTIONAL_ENCOUNTER.fullmatch(label):
         extra["optional"] = True
     add(key, "encounter", "Hub" if r["scene"] == "Level_0_Main" else region_of(r["scene"]), "None", r["scene"], chain=r["chain"], **extra)
+
+# The rooms of Chapter 3's two Demonic Realms are not fights of their own. Each has a BattleRound, but a room only runs it when it
+# is a door-closing fight (IsCloseDoorFight: one room of Realm 1, none of Realm 2); the other rooms just spawn a few enemies, and the
+# game lists none of them on its results screen. So 21 of these 22 locations could never be checked. Seeds made before that was
+# known still contain them: they stay in the data as "legacy" (the world does not create them any more), and the plugin sends them
+# when the realm's own fight is cleared ("paid_with" names that fight).
+realm_fight = {l["scene"]: l["key"] for l in locations
+               if l["category"] == "encounter" and re.fullmatch(r"BI\d+", l["key"].rpartition("/")[2])}
+for l in locations:
+    if l["category"] == "encounter" and re.fullmatch(r"Room\d+", l["key"].rpartition("/")[2]):
+        l["legacy"] = True
+        l["paid_with"] = realm_fight[l["scene"]]
 # ---------------------------------------------------------------- hand-overs and ability pickups
 # Things an NPC hands over: (key, scene, vanilla reward, kind). "gate" items open a part of a chapter, see the world's
 # SCENE_REQ / TRANSITION_REQ.

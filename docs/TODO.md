@@ -49,6 +49,9 @@ Working list for the plugin and the world. Newest items first within each sectio
 - **`skip_early_macguffin_checks`** (new world option, on by default, tried only in the world tests): with Chapter 1 first, a new
   seed has no Flower item and no `Level 1 Area 1: Pretty Little Flower` location, and the story hands the Flower over as in the
   base game. The plugin needs no change for it, but a game with it has not been played.
+- **0.5.0, not tried in the game:** a real early Shoe or Hat hand-in should log `Encounter ... is skipped: it shows as passed
+  with a perfect score in the results`; clearing realm fight BI02 should pay the Realm 2 rooms of an old seed; the Chapter 3
+  Secret Zone fight; the `post-Chapter` shop slots opening at the named point.
 
 ## Planned
 
@@ -68,6 +71,13 @@ Working list for the plugin and the world. Newest items first within each sectio
 - Ship the multiworld generation sweep (`multi_sweep.py`) as an optional tool.
 
 ## Done
+
+### 0.5.0
+
+- **Location names by chapter and area** (`tools/encounter_names.py`, `tools/location_names.py`): "Chapter N Area N" is the position in the Chapter Select list (`SELECT_POSITION`, from `data/chapter_select.md`); fights use the results screen's text (`HUD_RankAndResult`). Ids unchanged. Shop slots with a tier get `(post-Chapter N)` (tier 6 is `post-Climax`); chests and Senbei are numbered per place (`number_pickups`).
+- **The 22 Chapter 3 Demonic Realm room locations are legacy** (`legacy` and `paid_with` in `data/locations.json`, `Catalog.LegacyDue`, `LegacyPayout`): not in new seeds, paid to old seeds when the realm fight (BI01/BI02) is checked.
+- **A fight skipped by a hand-in is marked as passed in the results** (`EncounterResult.MarkPerfect`, called from `ReportFights`).
+- The shop-repair tests moved to seed 72 (a rename changes which seeds need a repair).
 
 ### 0.4.6
 

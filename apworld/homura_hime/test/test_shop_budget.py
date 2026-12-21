@@ -153,7 +153,7 @@ class TestGeneratedShops(unittest.TestCase):
             original(a, b)
 
         with mock.patch.object(shop_budget, "swap", counting):
-            for seed in (1,):
+            for seed in (72,):
                 self.assert_affordable(
                     generate(seed, {"puffer_swarm_traps": 0, "hexed_doll_trio_traps": 0,
                                     "skip_early_macguffin_checks": False}, 2)
@@ -194,7 +194,7 @@ class TestShortcutsMatchFullReplays(unittest.TestCase):
 
     def test_a_resumed_playthrough_matches_a_new_one(self):
         multiworld = generate(
-            1, {"puffer_swarm_traps": 0, "hexed_doll_trio_traps": 0, "skip_early_macguffin_checks": False}, 2,
+            72, {"puffer_swarm_traps": 0, "hexed_doll_trio_traps": 0, "skip_early_macguffin_checks": False}, 2,
             check=False,
         )  # needs a repair (see test_the_fill_repairs_...)
         run = shop_budget.Playthrough(multiworld, homura_hime_worlds(multiworld))

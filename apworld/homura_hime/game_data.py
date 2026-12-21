@@ -9,7 +9,11 @@ def _load(name: str):
     return json.loads(pkgutil.get_data(__name__.rpartition(".")[0], "data/" + name).decode("utf-8"))
 
 
-LOCATIONS: list[dict] = _load("locations.json")
+ALL_LOCATIONS: list[dict] = _load("locations.json")
+# The locations a new game has. A "legacy" location was in the world once and is not any more (the Demonic Realm
+# rooms of Chapter 3 are no fights of their own: most could never be checked). The data keeps them for the plugin,
+# which pays them to seeds that were made while they existed; the world does not create them.
+LOCATIONS: list[dict] = [loc for loc in ALL_LOCATIONS if not loc.get("legacy")]
 ITEMS: list[dict] = _load("items.json")
 REGIONS: dict = _load("regions.json")
 

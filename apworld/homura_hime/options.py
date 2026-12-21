@@ -70,7 +70,7 @@ class AdvancedMovementRequired(Toggle):
 
 class DangoCount(Range):
     """How many Special Hanami Dango are added to the item pool. The shop's Dango slot is a single location
-    regardless. When the locations in play cannot hold the count (without optional_locations there are 78 fewer), it
+    regardless. When the locations in play cannot hold the count (without optional_locations there are 56 fewer), it
     is lowered to what fits and the generation log says so."""
     display_name = "Special Hanami Dango In Pool"
     range_start = 0
@@ -86,8 +86,8 @@ class IncludeCutContent(Toggle):
 
 class OptionalLocations(DefaultOnToggle):
     """Whether the optional content is part of the game: the ambush fights and their chests (8 of them, 4 give nothing
-    in the base game), the glitched-spirit trials (20), the Kushinada head chases (5) and the fights of the Ikai
-    dungeon rooms and of the optional ambushes and trials (45), 78 locations in all. Off: they are no locations, the
+    in the base game), the glitched-spirit trials (20), the Kushinada head chases (5) and the fights of the
+    optional ambushes, trials and demonic realms (23), 56 locations in all. Off: they are no locations, the
     base game hands out what it always did there and the fights count for nothing."""
     display_name = "Optional Locations"
 
@@ -154,7 +154,7 @@ class MinimumKonpeito(Range):
 class PufferSwarmTraps(NamedRange):
     """How many Puffer Swarm Traps are added to the item pool. A trap spawns 4 flying bombs and 4 flying spiky enemies
     around you, 6 to 20 metres away. 0 has no traps. When the locations in play cannot hold the count (without
-    optional_locations there are 78 fewer), it is lowered to what fits and the generation log says so."""
+    optional_locations there are 56 fewer), it is lowered to what fits and the generation log says so."""
     display_name = "Puffer Swarm Traps In Pool"
     range_start = 0
     range_end = 99
@@ -165,7 +165,7 @@ class PufferSwarmTraps(NamedRange):
 class HexedDollTrioTraps(NamedRange):
     """How many Hexed Doll Trio Traps are added to the item pool. A trap spawns a trio of Hexed Dolls, one of each
     colour, 4 to 8 metres away from you, once you stand on solid ground. 0 has no traps. When the locations in play
-    cannot hold the count (without optional_locations there are 78 fewer), it is lowered to what fits and the
+    cannot hold the count (without optional_locations there are 56 fewer), it is lowered to what fits and the
     generation log says so."""
     display_name = "Hexed Doll Trio Traps In Pool"
     range_start = 0

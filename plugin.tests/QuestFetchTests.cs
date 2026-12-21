@@ -65,6 +65,6 @@ public class QuestFetchTests : IClassFixture<QuestFetchTests.Fixture>
         var quest = QuestFetch.FindCompletion("Level_1_Area_1_Main", "Gameplay_交付玩偶和花");
 
         Assert.Equal(new[] { "handover/flower" }, quest.Locations);
-        Assert.Equal("Level 1 Area 1: Pretty Little Flower", Catalog.Location("handover/flower").Name);
+        Assert.Equal("Chapter 1 Area 1: Pretty Little Flower", Catalog.Location("handover/flower").Name);
     }
 }

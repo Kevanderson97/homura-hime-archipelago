@@ -173,6 +173,7 @@ internal static class NpcHandInPatch
         if (BattleType == null) return;
         foreach (var fight in skipped.GetComponentsInChildren(BattleType, true))
         {
+            EncounterResult.MarkPerfect(fight);
             var chain = Hierarchy.Chain(fight.transform, 5);
             if (Catalog.Encounter(fight.gameObject.scene.name, chain) is { } loc
                 && ApClient.State != null && !ApClient.State.CheckedLocations.Contains(loc.Id))

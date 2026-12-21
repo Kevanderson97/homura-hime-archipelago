@@ -12,7 +12,7 @@
    -230.4
   ],
   "object": "TreasureChest_Konpeitou (1)",
-  "name": "Level 1 Area 1: Chest 1",
+  "name": "Chapter 1 Area 1: Chest 1",
   "konpeito": 3000,
   "scene_req": [
    "Pretty Little Flower"
@@ -31,7 +31,7 @@
    -58.8
   ],
   "object": "TreasureChest_Konpeitou (1)",
-  "name": "Level 1 Area 2: Chest 1",
+  "name": "Chapter 1 Area 1: Chest 2",
   "konpeito": 3000
  },
  {
@@ -47,7 +47,7 @@
    46.1
   ],
   "object": "TreasureChest_Konpeitou",
-  "name": "Level 1 Area 3: Chest 1",
+  "name": "Chapter 1 Area 1: Chest 3",
   "konpeito": 3000
  },
  {
@@ -63,7 +63,7 @@
    368.0
   ],
   "object": "TreasureChest_HPCrystal",
-  "name": "Level 1 Demonic Realm 1: Chest 1"
+  "name": "Chapter 1 Demonic Realm 1: Chest 1"
  },
  {
   "id": 7300004,
@@ -78,7 +78,7 @@
    11.5
   ],
   "object": "TreasureChest_Konpeitou (1)",
-  "name": "Level 2 Area 2: Chest 1",
+  "name": "Chapter 2 Area 1: Chest 1",
   "konpeito": 3000
  },
  {
@@ -94,7 +94,7 @@
    23.9
   ],
   "object": "TreasureChest_Omamori",
-  "name": "Level 2 Area 3: Chest 1"
+  "name": "Chapter 2 Area 2: Chest 1"
  },
  {
   "id": 7300006,
@@ -109,7 +109,7 @@
    24.7
   ],
   "object": "TreasureChest_SPCrystal",
-  "name": "Level 2 Area 3: Chest 2"
+  "name": "Chapter 2 Area 2: Chest 2"
  },
  {
   "id": 7300007,
@@ -124,7 +124,7 @@
    -24.9
   ],
   "object": "TreasureChest_HPCrystal",
-  "name": "Level 2 Area 3: Chest 3"
+  "name": "Chapter 2 Area 2: Chest 3"
  },
  {
   "id": 7300008,
@@ -139,7 +139,7 @@
    74.3
   ],
   "object": "TreasureChest_SPCrystal",
-  "name": "Level 2 Area 4: Chest 1"
+  "name": "Chapter 2 Area 2: Chest 4"
  },
  {
   "id": 7300009,
@@ -154,7 +154,7 @@
    -118.5
   ],
   "object": "TreasureChest_Konpeitou (1)",
-  "name": "Level 2 Area 5 2F: Chest 1",
+  "name": "Chapter 2 Area 3: Chest 1",
   "konpeito": 3000
  },
  {
@@ -170,7 +170,7 @@
    -23.5
   ],
   "object": "TreasureChest_HPChip",
-  "name": "Level 2 Area 5: Chest 1",
+  "name": "Chapter 2 Area 3: Chest 2",
   "konpeito": 3000
  },
  {
@@ -186,7 +186,7 @@
    -3.5
   ],
   "object": "TreasureChest_HPCrystal",
-  "name": "Level 2 Area 5: Chest 2"
+  "name": "Chapter 2 Area 3: Chest 3"
  },
  {
   "id": 7300012,
@@ -201,7 +201,7 @@
    -12.6
   ],
   "object": "TreasureChest_Konpeitou (1)",
-  "name": "Level 2 Area 8: Chest 1",
+  "name": "Chapter 2 Area 4: Chest 1",
   "konpeito": 3000
  },
  {
@@ -217,7 +217,7 @@
    183.5
   ],
   "object": "TreasureChest_Omamori",
-  "name": "Level 2 Demonic Realm 1: Chest 1"
+  "name": "Chapter 2 Demonic Realm 1: Chest 1"
  },
  {
   "id": 7300014,
@@ -232,7 +232,7 @@
    -216.0
   ],
   "object": "TreasureChest_Konpeitou",
-  "name": "Level 3 Area 2: Chest 1",
+  "name": "Chapter 3 Area 1: Chest 1",
   "konpeito": 3000
  },
  {
@@ -248,7 +248,7 @@
    -235.3
   ],
   "object": "TreasureChest_SPCrystal",
-  "name": "Level 3 Area 2: Chest 2"
+  "name": "Chapter 3 Area 1: Chest 2"
  },
  {
   "id": 7300016,
@@ -263,7 +263,7 @@
    -28.5
   ],
   "object": "TreasureChest_Konpeitou",
-  "name": "Level 3 Area 3: Chest 1",
+  "name": "Chapter 3 Area 2: Chest 1",
   "konpeito": 3000
  },
  {
@@ -279,7 +279,7 @@
    -132.4
   ],
   "object": "TreasureChest_Konpeitou (3)",
-  "name": "Level 3 Area 5: Chest 1",
+  "name": "Chapter 3 Area 3: Chest 1",
   "konpeito": 3000
  },
  {
@@ -295,7 +295,7 @@
    -81.7
   ],
   "object": "TreasureChest_Omamori (1)",
-  "name": "Level 3 Area 5: Chest 2"
+  "name": "Chapter 3 Area 3: Chest 2"
  },
  {
   "id": 7300019,
@@ -310,7 +310,7 @@
    101.6
   ],
   "object": "TreasureChest_Konpeitou",
-  "name": "Level 3 Area 7: Chest 1",
+  "name": "Chapter 3 Area 3: Chest 3",
   "konpeito": 3000
  },
  {
@@ -326,7 +326,7 @@
    30.0
   ],
   "object": "TreasureChest_SPCrystal",
-  "name": "Level 3 Area 7: Chest 2"
+  "name": "Chapter 3 Area 3: Chest 4"
  },
  {
   "id": 7300021,
@@ -341,7 +341,7 @@
    -134.0
   ],
   "object": "TreasureChest_SPCrystal",
-  "name": "Level 3 Demonic Realm 1: Chest 1"
+  "name": "Chapter 3 Demonic Realm 1: Chest 1"
  },
  {
   "id": 7300022,
@@ -356,7 +356,7 @@
    96.0
   ],
   "object": "TreasureChest_Konpeitou",
-  "name": "Level 3 Demonic Realm 1: Chest 2",
+  "name": "Chapter 3 Demonic Realm 1: Chest 2",
   "konpeito": 3000
  },
  {
@@ -372,7 +372,7 @@
    -808.0
   ],
   "object": "TreasureChest_Konpeitou",
-  "name": "Level 3 Demonic Realm 2: Chest 1",
+  "name": "Chapter 3 Demonic Realm 2: Chest 1",
   "konpeito": 3000
  },
  {
@@ -388,7 +388,7 @@
    -807.5
   ],
   "object": "TreasureChest_HPCrystal",
-  "name": "Level 3 Demonic Realm 2: Chest 2"
+  "name": "Chapter 3 Demonic Realm 2: Chest 2"
  },
  {
   "id": 7300025,
@@ -403,7 +403,7 @@
    114.3
   ],
   "object": "TreasureChest_Konpeitou (3)",
-  "name": "Level 4 Area 1: Chest 1",
+  "name": "Chapter 4 Area 1: Chest 1",
   "konpeito": 3000
  },
  {
@@ -419,7 +419,7 @@
    -144.9
   ],
   "object": "TreasureChest_Konpeitou (1)",
-  "name": "Level 4 Area 1: Chest 2",
+  "name": "Chapter 4 Area 1: Chest 2",
   "konpeito": 3000
  },
  {
@@ -435,7 +435,7 @@
    175.7
   ],
   "object": "TreasureChest_Konpeitou (2)",
-  "name": "Level 4 Area 1: Chest 3",
+  "name": "Chapter 4 Area 1: Chest 3",
   "konpeito": 3000
  },
  {
@@ -451,7 +451,7 @@
    -132.8
   ],
   "object": "TreasureChest_Konpeitou (1)",
-  "name": "Level 4 Area 2: Chest 1",
+  "name": "Chapter 4 Area 1: Chest 4",
   "konpeito": 3000
  },
  {
@@ -467,7 +467,7 @@
    -303.3
   ],
   "object": "TreasureChest_HPCrystal",
-  "name": "Level 4 Area 2: Chest 2"
+  "name": "Chapter 4 Area 1: Chest 5"
  },
  {
   "id": 7300030,
@@ -482,7 +482,7 @@
    -25.2
   ],
   "object": "TreasureChest_Omamori",
-  "name": "Level 4 Area 3: Chest 1"
+  "name": "Chapter 4 Area 2: Chest 1"
  },
  {
   "id": 7300031,
@@ -497,7 +497,7 @@
    -198.5
   ],
   "object": "TreasureChest_Konpeitou (1)",
-  "name": "Level 4 Area 3: Chest 2",
+  "name": "Chapter 4 Area 2: Chest 2",
   "konpeito": 3000
  },
  {
@@ -513,7 +513,7 @@
    70.6
   ],
   "object": "TreasureChest_Konpeitou",
-  "name": "Level 4 Area 4: Chest 1",
+  "name": "Chapter 4 Area 3: Chest 1",
   "konpeito": 3000
  },
  {
@@ -529,7 +529,7 @@
    126.3
   ],
   "object": "TreasureChest_Konpeitou (1)",
-  "name": "Level 5 Area 3: Chest 1",
+  "name": "Chapter 5 Area 1: Chest 1",
   "konpeito": 3000
  },
  {
@@ -545,7 +545,7 @@
    44.6
   ],
   "object": "TreasureChest_Konpeitou (1)",
-  "name": "Level 5 Area 4: Chest 1",
+  "name": "Chapter 5 Area 2: Chest 1",
   "konpeito": 3000
  },
  {
@@ -561,7 +561,7 @@
    41.2
   ],
   "object": "TreasureChest_HPCrystal",
-  "name": "Level 5 Area 4: Chest 2"
+  "name": "Chapter 5 Area 2: Chest 2"
  },
  {
   "id": 7300036,
@@ -576,7 +576,7 @@
    -60.0
   ],
   "object": "TreasureChest_Omamori",
-  "name": "Level 5 Area 5: Chest 1"
+  "name": "Chapter 5 Area 3: Chest 1"
  },
  {
   "id": 7300037,
@@ -591,7 +591,7 @@
    -94.0
   ],
   "object": "TreasureChest_HPCrystal",
-  "name": "Level 5 Area 5: Chest 2"
+  "name": "Chapter 5 Area 3: Chest 2"
  },
  {
   "id": 7300038,
@@ -606,7 +606,7 @@
    166.3
   ],
   "object": "TreasureChest_Konpeitou (1)",
-  "name": "Level 5 Demonic Realm 1: Chest 1",
+  "name": "Chapter 5 Demonic Realm 1: Chest 1",
   "konpeito": 3000
  },
  {
@@ -622,7 +622,7 @@
    76.5
   ],
   "object": "TreasureChest_SPCrystal",
-  "name": "Chapter 6 (Level 1) Area 3: Chest 1"
+  "name": "Chapter 6 Demonic Realm: Chest 1"
  },
  {
   "id": 7300040,
@@ -637,7 +637,7 @@
    245.9
   ],
   "object": "TreasureChest_Konpeitou (1)",
-  "name": "Chapter 6 (Level 1) Demonic Realm: Chest 1",
+  "name": "Chapter 6 Demonic Realm: Chest 2",
   "konpeito": 3000
  },
  {
@@ -653,7 +653,7 @@
    -17.4
   ],
   "object": "TreasureChest_HPCrystal",
-  "name": "Chapter 6 (Level 1) Boss: Chest 1"
+  "name": "Chapter 6 Boss: Chest 1"
  },
  {
   "id": 7300042,
@@ -668,7 +668,7 @@
    235.0
   ],
   "object": "TreasureChest_Omamori",
-  "name": "Chapter 6 (Level 2) Demonic Realm: Chest 1"
+  "name": "Chapter 6 Demonic Realm: Chest 3"
  },
  {
   "id": 7300043,
@@ -683,7 +683,7 @@
    265.5
   ],
   "object": "TreasureChest_Konpeitou (1)",
-  "name": "Chapter 6 (Level 2) Demonic Realm: Chest 2",
+  "name": "Chapter 6 Demonic Realm: Chest 4",
   "konpeito": 3000
  },
  {
@@ -699,7 +699,7 @@
    22.4
   ],
   "object": "TreasureChest_HPCrystal",
-  "name": "Chapter 7 (Level 3) Area 5: Chest 1"
+  "name": "Chapter 7 Area 1: Chest 1"
  },
  {
   "id": 7300045,
@@ -714,7 +714,7 @@
    -62.8
   ],
   "object": "TreasureChest_SPCrystal",
-  "name": "Chapter 7 (Level 3) Area 5: Chest 2"
+  "name": "Chapter 7 Area 1: Chest 2"
  },
  {
   "id": 7300046,
@@ -729,7 +729,7 @@
    -457.3
   ],
   "object": "TreasureChest_Konpeitou (1)",
-  "name": "Chapter 7 (Level 4) Area 2: Chest 1",
+  "name": "Chapter 7 Area 3: Chest 1",
   "konpeito": 3000
  },
  {
@@ -745,7 +745,7 @@
    19.9
   ],
   "object": "TreasureChest_SPCrystal",
-  "name": "Chapter 7 (Level 4) Area 2: Chest 2"
+  "name": "Chapter 7 Area 3: Chest 2"
  },
  {
   "id": 7300048,
@@ -760,7 +760,7 @@
    -92.0
   ],
   "object": "TreasureChest_Konpeitou",
-  "name": "Chapter 8 (Level 5) Area 5: Chest 1",
+  "name": "Chapter 8 Area 3: Chest 1",
   "konpeito": 3000
  },
  {
@@ -776,7 +776,7 @@
    23.8
   ],
   "object": "TreasureChest_Konpeitou",
-  "name": "Chapter 8 (Level 5) Area 5: Chest 2",
+  "name": "Chapter 8 Area 3: Chest 2",
   "konpeito": 3000
  },
  {
@@ -792,7 +792,7 @@
    387.0
   ],
   "object": "TreasureChest_SPCrystal",
-  "name": "Chapter 8 (Level 5) Demonic Realm: Chest 1"
+  "name": "Chapter 8 Demonic Realm: Chest 1"
  },
  {
   "id": 7300051,
@@ -807,7 +807,7 @@
    182.8
   ],
   "object": "TreasureChest_Konpeitou (1)",
-  "name": "Chapter 8 (Level 5) Demonic Realm: Chest 2",
+  "name": "Chapter 8 Demonic Realm: Chest 2",
   "konpeito": 3000
  },
  {
@@ -817,7 +817,7 @@
   "region": "Level1_Area_2_Entrance",
   "vanilla": "Konpeitou x5000",
   "scene": "Level_1_Area_2_Main",
-  "name": "Level 1 Area 2: Ambush Chest (C01)",
+  "name": "Chapter 1 Area 1 Ambush Chest",
   "konpeito": 5000
  },
  {
@@ -827,7 +827,7 @@
   "region": "Level2_Area_3_Entrance",
   "vanilla": "Konpeitou x5000",
   "scene": "Level_2_Area_3_Main",
-  "name": "Level 2 Area 3: Ambush Chest (C01)",
+  "name": "Chapter 2 Area 2 Ambush I Chest",
   "konpeito": 5000
  },
  {
@@ -837,7 +837,7 @@
   "region": "Level2_Area_5_Entrance",
   "vanilla": "Konpeitou x5000",
   "scene": "Level_2_Area_5_Main",
-  "name": "Level 2 Area 5: Ambush Chest (C03)",
+  "name": "Chapter 2 Area 3 Ambush III Chest",
   "konpeito": 5000
  },
  {
@@ -847,7 +847,7 @@
   "region": "Level3_Area_1_Entrance",
   "vanilla": "Konpeitou x5000",
   "scene": "Level_3_Area_2_Main",
-  "name": "Level 3 Area 2: Ambush Chest (C01)",
+  "name": "Chapter 3 Area 1 Ambush Chest",
   "konpeito": 5000
  },
  {
@@ -857,7 +857,7 @@
   "region": "Level1_Ikai_Part1_Entrance",
   "vanilla": "HP Shard",
   "scene": "Level_1_Ikai_Part_1_Main",
-  "name": "Level 1: Kushinada Head Chase"
+  "name": "Chapter 1 Demonic Realm 1 Kushinada Head Chase"
  },
  {
   "id": 7300057,
@@ -866,7 +866,7 @@
   "region": "Level2_Area_6_Entrance",
   "vanilla": "Konpeitou x5000",
   "scene": "Level_2_Ikai_Part1_Main",
-  "name": "Level 2: Kushinada Head Chase",
+  "name": "Chapter 2 Demonic Realm 1 Kushinada Head Chase",
   "konpeito": 5000
  },
  {
@@ -876,7 +876,7 @@
   "region": "Level3_Area_5_Entrance",
   "vanilla": "Konpeitou x5000",
   "scene": "Level_3_Ikai_Part1_Main",
-  "name": "Level 3: Kushinada Head Chase",
+  "name": "Chapter 3 Demonic Realm 1 Kushinada Head Chase",
   "konpeito": 5000
  },
  {
@@ -886,7 +886,7 @@
   "region": "Level4_Ikai_Part1_Entrance",
   "vanilla": "Konpeitou x5000",
   "scene": "Level_4_Ikai_Part1_Main",
-  "name": "Level 4: Kushinada Head Chase",
+  "name": "Chapter 4 Demonic Realm 1 Kushinada Head Chase",
   "konpeito": 5000
  },
  {
@@ -896,7 +896,7 @@
   "region": "Level5_Area_5_Entrance",
   "vanilla": "Konpeitou x5000",
   "scene": "Level_5_Ikai_Part2_Main",
-  "name": "Level 5: Kushinada Head Chase",
+  "name": "Chapter 5 Demonic Realm 2 Kushinada Head Chase",
   "konpeito": 5000
  },
  {
@@ -906,7 +906,7 @@
   "region": "Level2_Area_3_Entrance",
   "vanilla": "None",
   "scene": "Level_2_Area_3_Main",
-  "name": "Level 2 Area 3: Ambush Reward (C02)"
+  "name": "Chapter 2 Area 2 Ambush II Reward"
  },
  {
   "id": 7300062,
@@ -915,7 +915,7 @@
   "region": "Level2_Area_6_Entrance",
   "vanilla": "None",
   "scene": "Level_2_Ikai_Part1_Main",
-  "name": "Level 2 Demonic Realm 1: Ambush Reward (BI01)"
+  "name": "Chapter 2 Demonic Realm 1 Ambush IV Reward"
  },
  {
   "id": 7300063,
@@ -924,7 +924,7 @@
   "region": "Level4_Area_1_Entrance",
   "vanilla": "None",
   "scene": "Level_4_Area_1_Main",
-  "name": "Level 4 Area 1: Ambush Reward (C01)"
+  "name": "Chapter 4 Area 1 Ambush I Reward"
  },
  {
   "id": 7300064,
@@ -933,7 +933,7 @@
   "region": "Level5_Area_5_Entrance",
   "vanilla": "None",
   "scene": "Level_5_Area_5_Main",
-  "name": "Level 5 Area 5: Ambush Reward (C01)"
+  "name": "Chapter 5 Area 3 Ambush Reward"
  },
  {
   "id": 7300065,
@@ -948,7 +948,7 @@
    -149.4
   ],
   "senbei_type": "map",
-  "name": "Level 1 Area 1: Senbei 1"
+  "name": "Chapter 1 Area 1: Senbei 1"
  },
  {
   "id": 7300066,
@@ -963,7 +963,7 @@
    -37.2
   ],
   "senbei_type": "map",
-  "name": "Level 2 Area 2: Senbei 1"
+  "name": "Chapter 2 Area 1: Senbei 1"
  },
  {
   "id": 7300067,
@@ -978,7 +978,7 @@
    -8.2
   ],
   "senbei_type": "map",
-  "name": "Level 2 Area 3: Senbei 1"
+  "name": "Chapter 2 Area 2: Senbei 1"
  },
  {
   "id": 7300068,
@@ -993,7 +993,7 @@
    75.4
   ],
   "senbei_type": "map",
-  "name": "Level 2 Area 4: Senbei 1"
+  "name": "Chapter 2 Area 2: Senbei 2"
  },
  {
   "id": 7300069,
@@ -1008,7 +1008,7 @@
    -46.0
   ],
   "senbei_type": "map",
-  "name": "Level 2 Area 5: Senbei 1"
+  "name": "Chapter 2 Area 3: Senbei 1"
  },
  {
   "id": 7300070,
@@ -1023,7 +1023,7 @@
    140.7
   ],
   "senbei_type": "map",
-  "name": "Level 2 Area 7: Senbei 1"
+  "name": "Chapter 2 Area 4: Senbei 1"
  },
  {
   "id": 7300071,
@@ -1038,7 +1038,7 @@
    26.8
   ],
   "senbei_type": "map",
-  "name": "Level 2 Area 8: Senbei 1"
+  "name": "Chapter 2 Area 4: Senbei 2"
  },
  {
   "id": 7300072,
@@ -1053,7 +1053,7 @@
    -96.0
   ],
   "senbei_type": "map",
-  "name": "Level 3 Area 1: Senbei 1"
+  "name": "Chapter 3 Area 1: Senbei 1"
  },
  {
   "id": 7300073,
@@ -1068,7 +1068,7 @@
    -195.6
   ],
   "senbei_type": "map",
-  "name": "Level 3 Area 2: Senbei 1"
+  "name": "Chapter 3 Area 1: Senbei 2"
  },
  {
   "id": 7300074,
@@ -1083,7 +1083,7 @@
    108.9
   ],
   "senbei_type": "map",
-  "name": "Level 3 Area 3: Senbei 1"
+  "name": "Chapter 3 Area 2: Senbei 1"
  },
  {
   "id": 7300075,
@@ -1098,7 +1098,7 @@
    -129.0
   ],
   "senbei_type": "map",
-  "name": "Level 3 Area 4: Senbei 1"
+  "name": "Chapter 3 Area 2: Senbei 2"
  },
  {
   "id": 7300076,
@@ -1113,7 +1113,7 @@
    -94.2
   ],
   "senbei_type": "map",
-  "name": "Level 3 Area 5: Senbei 1"
+  "name": "Chapter 3 Area 3: Senbei 1"
  },
  {
   "id": 7300077,
@@ -1128,7 +1128,7 @@
    -95.4
   ],
   "senbei_type": "map",
-  "name": "Level 3 Area 5: Senbei 2"
+  "name": "Chapter 3 Area 3: Senbei 2"
  },
  {
   "id": 7300078,
@@ -1143,7 +1143,7 @@
    63.0
   ],
   "senbei_type": "map",
-  "name": "Level 3 Area 7: Senbei 1"
+  "name": "Chapter 3 Area 3: Senbei 3"
  },
  {
   "id": 7300079,
@@ -1158,7 +1158,7 @@
    61.8
   ],
   "senbei_type": "map",
-  "name": "Level 4 Area 1: Senbei 1"
+  "name": "Chapter 4 Area 1: Senbei 1"
  },
  {
   "id": 7300080,
@@ -1173,7 +1173,7 @@
    -48.8
   ],
   "senbei_type": "map",
-  "name": "Level 4 Area 1: Senbei 2"
+  "name": "Chapter 4 Area 1: Senbei 2"
  },
  {
   "id": 7300081,
@@ -1188,7 +1188,7 @@
    -184.0
   ],
   "senbei_type": "map",
-  "name": "Level 4 Area 2: Senbei 1"
+  "name": "Chapter 4 Area 1: Senbei 3"
  },
  {
   "id": 7300082,
@@ -1203,7 +1203,7 @@
    -57.3
   ],
   "senbei_type": "map",
-  "name": "Level 4 Area 2: Senbei 2"
+  "name": "Chapter 4 Area 1: Senbei 4"
  },
  {
   "id": 7300083,
@@ -1218,7 +1218,7 @@
    -94.2
   ],
   "senbei_type": "map",
-  "name": "Level 4 Area 3: Senbei 1"
+  "name": "Chapter 4 Area 2: Senbei 1"
  },
  {
   "id": 7300084,
@@ -1233,7 +1233,7 @@
    -66.7
   ],
   "senbei_type": "map",
-  "name": "Level 4 Area 3: Senbei 2"
+  "name": "Chapter 4 Area 2: Senbei 2"
  },
  {
   "id": 7300085,
@@ -1248,7 +1248,7 @@
    160.7
   ],
   "senbei_type": "map",
-  "name": "Level 5 Area 1: Senbei 1"
+  "name": "Chapter 5 Area 1: Senbei 1"
  },
  {
   "id": 7300086,
@@ -1263,7 +1263,7 @@
    37.5
   ],
   "senbei_type": "map",
-  "name": "Level 5 Area 3: Senbei 1"
+  "name": "Chapter 5 Area 1: Senbei 2"
  },
  {
   "id": 7300087,
@@ -1278,7 +1278,7 @@
    79.7
   ],
   "senbei_type": "map",
-  "name": "Level 5 Area 4: Senbei 1"
+  "name": "Chapter 5 Area 2: Senbei 1"
  },
  {
   "id": 7300088,
@@ -1293,7 +1293,7 @@
    -2.0
   ],
   "senbei_type": "map",
-  "name": "Level 5 Area 5: Senbei 1"
+  "name": "Chapter 5 Area 3: Senbei 1"
  },
  {
   "id": 7300089,
@@ -1308,7 +1308,7 @@
    -92.0
   ],
   "senbei_type": "map",
-  "name": "Level 5 Area 5: Senbei 2"
+  "name": "Chapter 5 Area 3: Senbei 2"
  },
  {
   "id": 7300090,
@@ -1323,7 +1323,7 @@
    -74.5
   ],
   "senbei_type": "map",
-  "name": "Chapter 6 (Level 1) Area 3: Senbei 1"
+  "name": "Chapter 6 Demonic Realm: Senbei 1"
  },
  {
   "id": 7300091,
@@ -1338,7 +1338,7 @@
    0.5
   ],
   "senbei_type": "map",
-  "name": "Chapter 6 (Level 1) Area 3: Senbei 2"
+  "name": "Chapter 6 Demonic Realm: Senbei 2"
  },
  {
   "id": 7300092,
@@ -1353,7 +1353,7 @@
    399.0
   ],
   "senbei_type": "map",
-  "name": "Chapter 6 (Level 1) Demonic Realm: Senbei 1"
+  "name": "Chapter 6 Demonic Realm: Senbei 3"
  },
  {
   "id": 7300093,
@@ -1368,7 +1368,7 @@
    -17.5
   ],
   "senbei_type": "map",
-  "name": "Chapter 6 (Level 1) Boss: Senbei 1"
+  "name": "Chapter 6 Boss: Senbei 1"
  },
  {
   "id": 7300094,
@@ -1383,7 +1383,7 @@
    398.1
   ],
   "senbei_type": "map",
-  "name": "Chapter 6 (Level 2) Demonic Realm: Senbei 1"
+  "name": "Chapter 6 Demonic Realm: Senbei 4"
  },
  {
   "id": 7300095,
@@ -1398,7 +1398,7 @@
    -12.1
   ],
   "senbei_type": "map",
-  "name": "Chapter 7 (Level 3) Area 5: Senbei 1"
+  "name": "Chapter 7 Area 1: Senbei 1"
  },
  {
   "id": 7300096,
@@ -1413,7 +1413,7 @@
    -95.4
   ],
   "senbei_type": "map",
-  "name": "Chapter 7 (Level 3) Area 5: Senbei 2"
+  "name": "Chapter 7 Area 1: Senbei 2"
  },
  {
   "id": 7300097,
@@ -1428,7 +1428,7 @@
    -47.5
   ],
   "senbei_type": "settlement",
-  "name": "Chapter 7 (Level 3) Area 5: Encounter Reward Senbei 3"
+  "name": "Chapter 7 Area 1: Encounter Reward Senbei 1"
  },
  {
   "id": 7300098,
@@ -1443,7 +1443,7 @@
    -47.4
   ],
   "senbei_type": "settlement",
-  "name": "Chapter 7 (Level 3) Area 5: Encounter Reward Senbei 4"
+  "name": "Chapter 7 Area 1: Encounter Reward Senbei 2"
  },
  {
   "id": 7300099,
@@ -1458,7 +1458,7 @@
    -444.4
   ],
   "senbei_type": "map",
-  "name": "Chapter 7 (Level 4) Area 2: Senbei 1"
+  "name": "Chapter 7 Area 3: Senbei 1"
  },
  {
   "id": 7300100,
@@ -1473,7 +1473,7 @@
    -316.1
   ],
   "senbei_type": "map",
-  "name": "Chapter 7 (Level 4) Area 2: Senbei 2"
+  "name": "Chapter 7 Area 3: Senbei 2"
  },
  {
   "id": 7300101,
@@ -1488,7 +1488,7 @@
    -7386.1
   ],
   "senbei_type": "settlement",
-  "name": "Chapter 7 (Level 4) Area 2: Encounter Reward Senbei 3"
+  "name": "Chapter 7 Area 3: Encounter Reward Senbei 1"
  },
  {
   "id": 7300102,
@@ -1503,7 +1503,7 @@
    -7386.2
   ],
   "senbei_type": "settlement",
-  "name": "Chapter 7 (Level 4) Area 2: Encounter Reward Senbei 4"
+  "name": "Chapter 7 Area 3: Encounter Reward Senbei 2"
  },
  {
   "id": 7300103,
@@ -1518,7 +1518,7 @@
    -65.2
   ],
   "senbei_type": "map",
-  "name": "Chapter 8 (Level 5) Area 5: Senbei 1"
+  "name": "Chapter 8 Area 3: Senbei 1"
  },
  {
   "id": 7300104,
@@ -1533,7 +1533,7 @@
    -86.8
   ],
   "senbei_type": "map",
-  "name": "Chapter 8 (Level 5) Area 5: Senbei 2"
+  "name": "Chapter 8 Area 3: Senbei 2"
  },
  {
   "id": 7300105,
@@ -1548,7 +1548,7 @@
    165.9
   ],
   "senbei_type": "map",
-  "name": "Chapter 8 (Level 5) Demonic Realm: Senbei 1"
+  "name": "Chapter 8 Demonic Realm: Senbei 1"
  },
  {
   "id": 7300106,
@@ -1563,7 +1563,7 @@
    10253.1
   ],
   "senbei_type": "settlement",
-  "name": "Chapter 8 (Level 5) Demonic Realm: Encounter Reward Senbei 2"
+  "name": "Chapter 8 Demonic Realm: Encounter Reward Senbei 1"
  },
  {
   "id": 7300107,
@@ -1619,7 +1619,7 @@
    1.5,
    -1.6
   ],
-  "name": "Journal: Level 1 Diary 1"
+  "name": "Journal: Chapter 1 Diary 1"
  },
  {
   "id": 7300111,
@@ -1628,7 +1628,7 @@
   "region": "Level1_Area_2_Entrance",
   "vanilla": "Codex_Note_Level1_Diary2",
   "scene": "Level_1_Area_2_Main",
-  "name": "Journal: Level 1 Diary 2"
+  "name": "Journal: Chapter 1 Diary 2"
  },
  {
   "id": 7300112,
@@ -1642,7 +1642,7 @@
    2.2,
    -18.2
   ],
-  "name": "Journal: Level 1 Diary 3"
+  "name": "Journal: Chapter 1 Diary 3"
  },
  {
   "id": 7300113,
@@ -1656,7 +1656,7 @@
    16.7,
    146.9
   ],
-  "name": "Journal: Level 1 History"
+  "name": "Journal: Chapter 1 History"
  },
  {
   "id": 7300114,
@@ -1670,7 +1670,7 @@
    0.0,
    -44.6
   ],
-  "name": "Journal: Level 1 Newspaper"
+  "name": "Journal: Chapter 1 Newspaper"
  },
  {
   "id": 7300115,
@@ -1684,7 +1684,7 @@
    -2.0,
    -221.9
   ],
-  "name": "Journal: Level 1 Rural Horror",
+  "name": "Journal: Chapter 1 Rural Horror",
   "scene_req": [
    "Pretty Little Flower"
   ]
@@ -1701,7 +1701,7 @@
    139.8,
    661.0
   ],
-  "name": "Journal: Level 2 Diary 1"
+  "name": "Journal: Chapter 2 Diary 1"
  },
  {
   "id": 7300117,
@@ -1715,7 +1715,7 @@
    40.4,
    97.0
   ],
-  "name": "Journal: Level 2 Diary 2"
+  "name": "Journal: Chapter 2 Diary 2"
  },
  {
   "id": 7300118,
@@ -1729,7 +1729,7 @@
    -0.4,
    13.1
   ],
-  "name": "Journal: Level 2 Diary 3"
+  "name": "Journal: Chapter 2 Diary 3"
  },
  {
   "id": 7300119,
@@ -1743,7 +1743,7 @@
    14.1,
    -68.7
   ],
-  "name": "Journal: Level 2 Handwriting 1"
+  "name": "Journal: Chapter 2 Handwriting 1"
  },
  {
   "id": 7300120,
@@ -1757,7 +1757,7 @@
    6.5,
    232.0
   ],
-  "name": "Journal: Level 2 Handwriting 2"
+  "name": "Journal: Chapter 2 Handwriting 2"
  },
  {
   "id": 7300121,
@@ -1771,7 +1771,7 @@
    0.3,
    -45.2
   ],
-  "name": "Journal: Level 2 Memo"
+  "name": "Journal: Chapter 2 Memo"
  },
  {
   "id": 7300122,
@@ -1785,7 +1785,7 @@
    12.1,
    17.9
   ],
-  "name": "Journal: Level 2 Research"
+  "name": "Journal: Chapter 2 Research"
  },
  {
   "id": 7300123,
@@ -1799,7 +1799,7 @@
    25.5,
    7.5
   ],
-  "name": "Journal: Level 2 Rural Horror"
+  "name": "Journal: Chapter 2 Rural Horror"
  },
  {
   "id": 7300124,
@@ -1813,7 +1813,7 @@
    0.0,
    -69.8
   ],
-  "name": "Journal: Level 3 Diary 1"
+  "name": "Journal: Chapter 3 Diary 1"
  },
  {
   "id": 7300125,
@@ -1827,7 +1827,7 @@
    -3.3,
    -56.9
   ],
-  "name": "Journal: Level 3 Diary 2"
+  "name": "Journal: Chapter 3 Diary 2"
  },
  {
   "id": 7300126,
@@ -1841,7 +1841,7 @@
    0.0,
    12.9
   ],
-  "name": "Journal: Level 3 Doctrine"
+  "name": "Journal: Chapter 3 Doctrine"
  },
  {
   "id": 7300127,
@@ -1855,7 +1855,7 @@
    0.2,
    34.3
   ],
-  "name": "Journal: Level 3 Memo"
+  "name": "Journal: Chapter 3 Memo"
  },
  {
   "id": 7300128,
@@ -1869,7 +1869,7 @@
    0.3,
    -114.5
   ],
-  "name": "Journal: Level 3 Record 1"
+  "name": "Journal: Chapter 3 Record 1"
  },
  {
   "id": 7300129,
@@ -1883,7 +1883,7 @@
    0.0,
    4.8
   ],
-  "name": "Journal: Level 3 Record 2"
+  "name": "Journal: Chapter 3 Record 2"
  },
  {
   "id": 7300130,
@@ -1897,7 +1897,7 @@
    0.0,
    -118.8
   ],
-  "name": "Journal: Level 3 Rural Horror"
+  "name": "Journal: Chapter 3 Rural Horror"
  },
  {
   "id": 7300131,
@@ -1911,7 +1911,7 @@
    0.0,
    -3.4
   ],
-  "name": "Journal: Level 3 Sacrifice"
+  "name": "Journal: Chapter 3 Sacrifice"
  },
  {
   "id": 7300132,
@@ -1925,7 +1925,7 @@
    0.0,
    -111.6
   ],
-  "name": "Journal: Level 4 Flyers"
+  "name": "Journal: Chapter 4 Flyers"
  },
  {
   "id": 7300133,
@@ -1939,7 +1939,7 @@
    4.7,
    -39.2
   ],
-  "name": "Journal: Level 4 Dog Diary"
+  "name": "Journal: Chapter 4 Dog Diary"
  },
  {
   "id": 7300134,
@@ -1953,7 +1953,7 @@
    -0.3,
    -14.4
   ],
-  "name": "Journal: Level 5 Letter"
+  "name": "Journal: Chapter 5 Letter"
  },
  {
   "id": 7300135,
@@ -1967,7 +1967,7 @@
    27.4,
    351.0
   ],
-  "name": "Journal: Level 5 Letter Agasa"
+  "name": "Journal: Chapter 5 Letter Agasa"
  },
  {
   "id": 7300136,
@@ -1981,7 +1981,7 @@
    0.0,
    43.2
   ],
-  "name": "Journal: Level 5 Newspaper 1"
+  "name": "Journal: Chapter 5 Newspaper 1"
  },
  {
   "id": 7300137,
@@ -1995,7 +1995,7 @@
    0.0,
    -78.0
   ],
-  "name": "Journal: Level 5 Newspaper 2"
+  "name": "Journal: Chapter 5 Newspaper 2"
  },
  {
   "id": 7300138,
@@ -2009,7 +2009,7 @@
    24.7,
    284.9
   ],
-  "name": "Journal: Level 5 Newspaper 3"
+  "name": "Journal: Chapter 5 Newspaper 3"
  },
  {
   "id": 7300139,
@@ -2023,7 +2023,7 @@
    0.0,
    -45.7
   ],
-  "name": "Journal: Level 5 Proof"
+  "name": "Journal: Chapter 5 Proof"
  },
  {
   "id": 7300140,
@@ -2037,7 +2037,7 @@
    0.0,
    14.7
   ],
-  "name": "Journal: Level 5 Rural Horror"
+  "name": "Journal: Chapter 5 Rural Horror"
  },
  {
   "id": 7300141,
@@ -2217,7 +2217,7 @@
   "shop_type": "skill",
   "price": 8000,
   "senbei": 1,
-  "name": "Shop: Skill Sharp Claws"
+  "name": "Shop: Skill Sharp Claws (post-Chapter 3)"
  },
  {
   "id": 7300156,
@@ -2229,7 +2229,7 @@
   "shop_type": "skill",
   "price": 12000,
   "senbei": 2,
-  "name": "Shop: Skill Dark Prison"
+  "name": "Shop: Skill Dark Prison (post-Chapter 3)"
  },
  {
   "id": 7300157,
@@ -2241,7 +2241,7 @@
   "shop_type": "skill",
   "price": 16000,
   "senbei": 1,
-  "name": "Shop: Skill Binding Curse"
+  "name": "Shop: Skill Binding Curse (post-Chapter 2)"
  },
  {
   "id": 7300158,
@@ -2253,7 +2253,7 @@
   "shop_type": "skill",
   "price": 16000,
   "senbei": 1,
-  "name": "Shop: Skill Bloodflame Palm"
+  "name": "Shop: Skill Bloodflame Palm (post-Chapter 2)"
  },
  {
   "id": 7300159,
@@ -2265,7 +2265,7 @@
   "shop_type": "skill",
   "price": 36000,
   "senbei": 1,
-  "name": "Shop: Skill Heavenly Guardians"
+  "name": "Shop: Skill Heavenly Guardians (post-Chapter 4)"
  },
  {
   "id": 7300160,
@@ -2277,7 +2277,7 @@
   "shop_type": "skill",
   "price": 36000,
   "senbei": 2,
-  "name": "Shop: Skill Phantom Warrior"
+  "name": "Shop: Skill Phantom Warrior (post-Chapter 4)"
  },
  {
   "id": 7300161,
@@ -2289,7 +2289,7 @@
   "shop_type": "skill",
   "price": 12000,
   "senbei": 1,
-  "name": "Shop: Skill Needle Rain"
+  "name": "Shop: Skill Needle Rain (post-Chapter 5)"
  },
  {
   "id": 7300162,
@@ -2301,7 +2301,7 @@
   "shop_type": "omamori",
   "price": 16000,
   "senbei": 0,
-  "name": "Shop: Omamori Strength Charm (S)"
+  "name": "Shop: Omamori Strength Charm (S) (post-Chapter 1)"
  },
  {
   "id": 7300163,
@@ -2313,7 +2313,7 @@
   "shop_type": "omamori",
   "price": 16000,
   "senbei": 0,
-  "name": "Shop: Omamori Bone Charm (S)"
+  "name": "Shop: Omamori Bone Charm (S) (post-Chapter 1)"
  },
  {
   "id": 7300164,
@@ -2325,7 +2325,7 @@
   "shop_type": "omamori",
   "price": 16000,
   "senbei": 0,
-  "name": "Shop: Omamori Life Charm (S)"
+  "name": "Shop: Omamori Life Charm (S) (post-Chapter 1)"
  },
  {
   "id": 7300165,
@@ -2337,7 +2337,7 @@
   "shop_type": "omamori",
   "price": 16000,
   "senbei": 0,
-  "name": "Shop: Omamori Heal Blessing Charm"
+  "name": "Shop: Omamori Heal Blessing Charm (post-Chapter 1)"
  },
  {
   "id": 7300166,
@@ -2349,7 +2349,7 @@
   "shop_type": "omamori",
   "price": 16000,
   "senbei": 3,
-  "name": "Shop: Omamori Golden Fragment"
+  "name": "Shop: Omamori Golden Fragment (post-Chapter 1)"
  },
  {
   "id": 7300167,
@@ -2361,7 +2361,7 @@
   "shop_type": "omamori",
   "price": 24000,
   "senbei": 1,
-  "name": "Shop: Omamori Evasion Gem"
+  "name": "Shop: Omamori Evasion Gem (post-Chapter 1)"
  },
  {
   "id": 7300168,
@@ -2373,7 +2373,7 @@
   "shop_type": "omamori",
   "price": 16000,
   "senbei": 3,
-  "name": "Shop: Omamori Aegis Fragment"
+  "name": "Shop: Omamori Aegis Fragment (post-Chapter 2)"
  },
  {
   "id": 7300169,
@@ -2385,7 +2385,7 @@
   "shop_type": "omamori",
   "price": 32000,
   "senbei": 1,
-  "name": "Shop: Omamori Invincible Blade"
+  "name": "Shop: Omamori Invincible Blade (post-Chapter 3)"
  },
  {
   "id": 7300170,
@@ -2397,7 +2397,7 @@
   "shop_type": "omamori",
   "price": 32000,
   "senbei": 1,
-  "name": "Shop: Omamori Invincible Gale"
+  "name": "Shop: Omamori Invincible Gale (post-Chapter 3)"
  },
  {
   "id": 7300171,
@@ -2409,7 +2409,7 @@
   "shop_type": "omamori",
   "price": 24000,
   "senbei": 2,
-  "name": "Shop: Omamori Shura Ashes"
+  "name": "Shop: Omamori Shura Ashes (post-Climax)"
  },
  {
   "id": 7300172,
@@ -2550,7 +2550,7 @@
   "region": "Hub",
   "vanilla": "Senbei x1",
   "chapter": "Level1",
-  "name": "Level 1 Clear Reward",
+  "name": "Chapter 1 Clear Reward",
   "konpeito": 6000
  },
  {
@@ -2560,7 +2560,7 @@
   "region": "Hub",
   "vanilla": "Gun_Funnel",
   "chapter": "Level2",
-  "name": "Level 2 Clear Reward",
+  "name": "Chapter 2 Clear Reward",
   "konpeito": 6000
  },
  {
@@ -2570,7 +2570,7 @@
   "region": "Hub",
   "vanilla": "Kushinada_Dango",
   "chapter": "Level3",
-  "name": "Level 3 Clear Reward",
+  "name": "Chapter 3 Clear Reward",
   "konpeito": 6000
  },
  {
@@ -2580,7 +2580,7 @@
   "region": "Hub",
   "vanilla": "Skill_Chain Lightning",
   "chapter": "Level4",
-  "name": "Level 4 Clear Reward",
+  "name": "Chapter 4 Clear Reward",
   "konpeito": 6000
  },
  {
@@ -2590,7 +2590,7 @@
   "region": "Hub",
   "vanilla": "Skill_Quaking Strike",
   "chapter": "Level5",
-  "name": "Level 5 Clear Reward",
+  "name": "Chapter 5 Clear Reward",
   "konpeito": 6000
  },
  {
@@ -2696,7 +2696,7 @@
   "region": "Level4_Area_4_Entrance",
   "vanilla": "Codex_Important_Level4_ProofOfTheLnugami",
   "scene": "Level_4_Area_Arena_Main",
-  "name": "Tournament Reward"
+  "name": "Chapter 4 Inugami Martial Arts Tournament Reward 1"
  },
  {
   "id": 7300199,
@@ -2705,7 +2705,7 @@
   "region": "Level4_Area_4_Entrance",
   "vanilla": "Codex_Important_Level4_AppleCandy; Codex_Important_Level4_ChocolBanana; Codex_Important_Level4_Takoyaki; Codex_Important_Level4_WaterBall",
   "scene": "Level_4_Area_4_Main",
-  "name": "Festival Stall Treat"
+  "name": "Chapter 4 Area 3: Festival Stall Treat"
  },
  {
   "id": 7300200,
@@ -2714,7 +2714,7 @@
   "region": "Level3_Area_5_Entrance",
   "vanilla": "Konpeitou x5000",
   "scene": "Level_3_Area_7_Main",
-  "name": "Level 3 Area 7: Glitched Spirit Trial 01",
+  "name": "Chapter 3 Area 3 Glitched Spirit Helper Trial I Reward 1",
   "konpeito": 5000
  },
  {
@@ -2724,7 +2724,7 @@
   "region": "Level4_Area_3_Entrance",
   "vanilla": "Konpeitou x5000",
   "scene": "Level_4_Area_3_Main",
-  "name": "Level 4 Area 3: Glitched Spirit Trial 02",
+  "name": "Chapter 4 Area 2 Glitched Spirit Helper Trial II Reward 1",
   "konpeito": 5000
  },
  {
@@ -2734,7 +2734,7 @@
   "region": "Level5_Area_4_Entrance",
   "vanilla": "Konpeitou x5000",
   "scene": "Level_5_Area_4_Main",
-  "name": "Level 5 Area 4: Glitched Spirit Trial 03",
+  "name": "Chapter 5 Area 2 Glitched Spirit Helper Trial III Reward 1",
   "konpeito": 5000
  },
  {
@@ -2744,7 +2744,7 @@
   "region": "LevelFinalP1_L1_Ikai_Entrance",
   "vanilla": "Konpeitou x5000",
   "scene": "Level_FinalP1_L1_A3_Main",
-  "name": "Chapter 6 (Level 1) Area 3: Glitched Spirit Trial 04",
+  "name": "Chapter 6 Demonic Realm Glitched Spirit Helper Trial IV Reward 1",
   "konpeito": 5000
  },
  {
@@ -2754,7 +2754,7 @@
   "region": "LevelFinalP2_L3_A5_Entrance",
   "vanilla": "Konpeitou x5000",
   "scene": "Level_FinalP2_L3_A5_Main",
-  "name": "Chapter 7 (Level 3) Area 5: Glitched Spirit Trial 05",
+  "name": "Chapter 7 Area 1 Glitched Spirit Helper Trial V Reward 1",
   "konpeito": 5000
  },
  {
@@ -2764,7 +2764,7 @@
   "region": "LevelFinalP2_L3_A5_Entrance",
   "vanilla": "Senbei x3",
   "scene": "Level_FinalP2_L3_A5_Main",
-  "name": "Chapter 7 (Level 3) Area 5: Glitched Spirit Trial 06"
+  "name": "Chapter 7 Area 1 Glitched Spirit Helper Trial VI Reward 1"
  },
  {
   "id": 7300206,
@@ -2773,7 +2773,7 @@
   "region": "LevelFinalP2_L4_A2_Entrance",
   "vanilla": "Senbei x3",
   "scene": "Level_FinalP2_L4_A2_Main",
-  "name": "Chapter 7 (Level 4) Area 2: Glitched Spirit Trial 07"
+  "name": "Chapter 7 Area 3 Glitched Spirit Helper Trial VII Reward 1"
  },
  {
   "id": 7300207,
@@ -2782,7 +2782,7 @@
   "region": "LevelFinalP3_L5_Ikai_Entrance",
   "vanilla": "Senbei x3",
   "scene": "Level_FinalP3_L5_Ikai_Main",
-  "name": "Chapter 8 (Level 5) Demonic Realm: Glitched Spirit Trial 08"
+  "name": "Chapter 8 Demonic Realm Glitched Spirit Helper Trial VIII Reward 1"
  },
  {
   "id": 7300208,
@@ -2791,7 +2791,7 @@
   "region": "LevelFinalP3_L5_A5_Entrance",
   "vanilla": "Konpeitou x5000",
   "scene": "Level_FinalP3_L5_A5_Main",
-  "name": "Chapter 8 (Level 5) Area 5: Glitched Spirit Trial 09",
+  "name": "Chapter 8 Area 3 Glitched Spirit Helper Trial IX Reward 1",
   "konpeito": 5000
  },
  {
@@ -2801,7 +2801,7 @@
   "region": "LevelFinalP3_L5_A5_Entrance",
   "vanilla": "Konpeitou x5000",
   "scene": "Level_FinalP3_L5_A5_Main",
-  "name": "Chapter 8 (Level 5) Area 5: Glitched Spirit Trial 10",
+  "name": "Chapter 8 Area 3 Glitched Spirit Helper Trial X Reward 1",
   "konpeito": 5000
  },
  {
@@ -2812,7 +2812,7 @@
   "vanilla": "Codex_Important_Level1_Flower",
   "scene": "Level_1_Area_1_Main",
   "hand_type": "gate",
-  "name": "Level 1 Area 1: Pretty Little Flower"
+  "name": "Chapter 1 Area 1: Pretty Little Flower"
  },
  {
   "id": 7300211,
@@ -2822,7 +2822,7 @@
   "vanilla": "Codex_Important_Level2_Launcher",
   "scene": "Level_2_Area_1_Main",
   "hand_type": "gate",
-  "name": "Level 2 Area 1: Elevator Lever"
+  "name": "Chapter 2 Area 1: Elevator Lever"
  },
  {
   "id": 7300212,
@@ -2832,7 +2832,7 @@
   "vanilla": "Codex_Important_Level2_Boot",
   "scene": "Level_2_Area_4_Main",
   "hand_type": "gate",
-  "name": "Level 2 Area 4: Nurikabe's Shoe"
+  "name": "Chapter 2 Area 2: Nurikabe's Shoe"
  },
  {
   "id": 7300213,
@@ -2842,7 +2842,7 @@
   "vanilla": "Codex_Important_Level3_Nurikabe'sHat",
   "scene": "Level_3_Area_5_Main",
   "hand_type": "gate",
-  "name": "Level 3 Area 5: Nurikabe's Hat"
+  "name": "Chapter 3 Area 3: Nurikabe's Hat"
  },
  {
   "id": 7300214,
@@ -2852,7 +2852,7 @@
   "vanilla": "Codex_Important_Level4_FreshFish",
   "scene": "Level_4_Area_3_Main",
   "hand_type": "gate",
-  "name": "Level 4 Area 3: Fresh Fish"
+  "name": "Chapter 4 Area 2: Fresh Fish"
  },
  {
   "id": 7300215,
@@ -2862,7 +2862,7 @@
   "vanilla": "Codex_Important_Level5_Nurikabe'sGloves",
   "scene": "Level_5_Area_5_Main",
   "hand_type": "gate",
-  "name": "Level 5 Area 5: Nurikabe's Gloves"
+  "name": "Chapter 5 Area 3: Nurikabe's Gloves"
  },
  {
   "id": 7300216,
@@ -2872,7 +2872,7 @@
   "vanilla": "HH_SpecialMove",
   "scene": "Level3_SecretZone_Main",
   "hand_type": "ability",
-  "name": "Level 3 Secret Zone: Mirage Daydream: Slash"
+  "name": "Chapter 3 Secret Zone: Mirage Daydream: Slash"
  },
  {
   "id": 7300217,
@@ -2882,7 +2882,7 @@
   "vanilla": "Omamori_Ann",
   "scene": "Level_4_Area_4_Main",
   "hand_type": "omamori",
-  "name": "Level 4 Area 4: Ann's Handmade Omamori"
+  "name": "Chapter 4 Area 3: Ann's Handmade Omamori"
  },
  {
   "id": 7300218,
@@ -2892,7 +2892,7 @@
   "vanilla": "TransformationAbility",
   "scene": "Level_FinalP1_L2_A5_Main",
   "hand_type": "ability",
-  "name": "Chapter 6 (Level 2) Area 5: TransformationAbility"
+  "name": "Chapter 6 Area 2: Transformation Ability"
  },
  {
   "id": 7300219,
@@ -2901,7 +2901,7 @@
   "region": "Hub",
   "vanilla": "Gun_Laser",
   "hand_type": "gun",
-  "name": "None: Desire Circle"
+  "name": "Hub (post-Chapter 1): Desire Circle"
  },
  {
   "id": 7300220,
@@ -2923,7 +2923,7 @@
   "scene_req": [
    "Pretty Little Flower"
   ],
-  "name": "Level 1 Area 2: Skill Phantom Blade"
+  "name": "Chapter 1 Area 1: Skill Phantom Blade"
  },
  {
   "id": 7300222,
@@ -2933,7 +2933,7 @@
   "vanilla": "None",
   "scene": "Level1Boss_Main",
   "chain": "BattleRound",
-  "name": "Level 1 Boss: Fight"
+  "name": "Chapter 1 Boss Exorcism: The Skeleton Girl (Pass 1)"
  },
  {
   "id": 7300223,
@@ -2943,7 +2943,7 @@
   "vanilla": "None",
   "scene": "Level2Boss_Main",
   "chain": "BattleRound",
-  "name": "Level 2 Boss: Fight"
+  "name": "Chapter 2 Boss Exorcism: The Flower and Corpse Princess"
  },
  {
   "id": 7300224,
@@ -2953,7 +2953,7 @@
   "vanilla": "None",
   "scene": "Level3Boss_Main",
   "chain": "BattleRound",
-  "name": "Level 3 Boss: Fight"
+  "name": "Chapter 3 Boss Exorcism: The Holy Maiden of the Full Moon Order"
  },
  {
   "id": 7300225,
@@ -2963,7 +2963,7 @@
   "vanilla": "None",
   "scene": "Level3_SecretZone_Main",
   "chain": "BattleRound < 詛咒小黑流程 < 中心點",
-  "name": "Level 3 Secret Zone: Fight"
+  "name": "Chapter 3 Secret Zone Fight"
  },
  {
   "id": 7300226,
@@ -2973,7 +2973,7 @@
   "vanilla": "None",
   "scene": "Level_0_Main",
   "chain": "BattleRound_ < FSM_最終驗收GamePlay < FSM < Gameplay_實戰練習 < GameplayRound_戰鬥教學",
-  "name": "Tutorial: Fight"
+  "name": "Tutorial Encounter"
  },
  {
   "id": 7300227,
@@ -2983,7 +2983,7 @@
   "vanilla": "None",
   "scene": "Level_1_Area_1_Main",
   "chain": "BattleRound_ < FSM BattleRound < Gameplay_B02 < GameplayRound_B02與祭品事件 < GameplayRoundHandler",
-  "name": "Level 1 Area 1: Fight"
+  "name": "Chapter 1 Area 1 Encounter II"
  },
  {
   "id": 7300228,
@@ -2993,7 +2993,7 @@
   "vanilla": "None",
   "scene": "Level_1_Area_1_Main",
   "chain": "BattleRound_B01 < FSM BattleRound < Gameplay_B01 < GameplayRound_戰鬥B01 < GameplayRoundHandler",
-  "name": "Level 1 Area 1: Encounter B01"
+  "name": "Chapter 1 Area 1 Encounter I"
  },
  {
   "id": 7300229,
@@ -3003,7 +3003,7 @@
   "vanilla": "None",
   "scene": "Level_1_Area_2_Main",
   "chain": "BattleRound_B03 < FSM BattleRound < Gameplay_B03 < GameplayRound_戰鬥B03 < GameplayRoundHandler",
-  "name": "Level 1 Area 2: Encounter B03"
+  "name": "Chapter 1 Area 1 Encounter III"
  },
  {
   "id": 7300230,
@@ -3014,7 +3014,7 @@
   "scene": "Level_1_Area_2_Main",
   "chain": "BattleRound_C01 < FSM BattleRound Template < Gameplay_C01 < GameplayRound_額外戰鬥C01 < GameplayRoundHandler",
   "optional": true,
-  "name": "Level 1 Area 2: Encounter C01"
+  "name": "Chapter 1 Area 1 Ambush"
  },
  {
   "id": 7300231,
@@ -3024,7 +3024,7 @@
   "vanilla": "None",
   "scene": "Level_1_Area_3_Main",
   "chain": "BattleRound_B04 < FSM BattleRound < Gameplay_B04必要戰鬥 < GameplayRound_小梅與玩偶和B04 < GameplayRoundHandler",
-  "name": "Level 1 Area 3: Encounter B04"
+  "name": "Chapter 1 Area 1 Encounter IV"
  },
  {
   "id": 7300232,
@@ -3034,7 +3034,7 @@
   "vanilla": "None",
   "scene": "Level_1_BossPass2",
   "chain": "BattleRound",
-  "name": "Level 1 Boss (Pass 2): Fight"
+  "name": "Chapter 1 Boss Exorcism: The Skeleton Girl (Pass 2)"
  },
  {
   "id": 7300233,
@@ -3044,7 +3044,7 @@
   "vanilla": "None",
   "scene": "Level_1_Ikai_Part_1_Main",
   "chain": "BattleRound_B01 < FSM BattleRound B01 < Gameplay_B01必要戰鬥 < GameplayRound_DemoBattle < GameplayRoundHandler",
-  "name": "Level 1 Demonic Realm 1: Encounter B01"
+  "name": "Chapter 1 Demonic Realm 1 Encounter"
  },
  {
   "id": 7300234,
@@ -3054,7 +3054,7 @@
   "vanilla": "None",
   "scene": "Level_2_Area_2_Main",
   "chain": "BattleRound_B01 < FSM BattleRound < Gameplay_B01 < GameplayRound_戰鬥B01與離開 < GameplayRoundHandler",
-  "name": "Level 2 Area 2: Encounter B01"
+  "name": "Chapter 2 Area 1 Encounter I"
  },
  {
   "id": 7300235,
@@ -3064,7 +3064,7 @@
   "vanilla": "None",
   "scene": "Level_2_Area_3_Main",
   "chain": "BattleRound_B02 < FSM BattleRound < Gameplay_B02&DE < GameplayRound_戰鬥B02&結尾DE < GameplayRoundHandler",
-  "name": "Level 2 Area 3: Encounter B02"
+  "name": "Chapter 2 Area 2 Encounter II"
  },
  {
   "id": 7300236,
@@ -3075,7 +3075,7 @@
   "scene": "Level_2_Area_3_Main",
   "chain": "BattleRound_C01 < FSM BattleRound Template < Gameplay_C01 < GameplayRound_C01 < GameplayRoundHandler",
   "optional": true,
-  "name": "Level 2 Area 3: Encounter C01"
+  "name": "Chapter 2 Area 2 Ambush I"
  },
  {
   "id": 7300237,
@@ -3086,7 +3086,7 @@
   "scene": "Level_2_Area_3_Main",
   "chain": "BattleRound_C02 < FSM BattleRound Template < Gameplay_C02 < GameplayRound_C02 < GameplayRoundHandler",
   "optional": true,
-  "name": "Level 2 Area 3: Encounter C02"
+  "name": "Chapter 2 Area 2 Ambush II"
  },
  {
   "id": 7300238,
@@ -3096,7 +3096,7 @@
   "vanilla": "None",
   "scene": "Level_2_Area_4_Main",
   "chain": "BattleRound_B03 < FSM < Gameplay_B03 < GameplayRound_大水與塗壁流程 < GameplayRoundHandler",
-  "name": "Level 2 Area 4: Encounter B03"
+  "name": "Chapter 2 Area 2 Encounter III"
  },
  {
   "id": 7300239,
@@ -3106,7 +3106,7 @@
   "vanilla": "None",
   "scene": "Level_2_Area_4_Main",
   "chain": "BattleRound_B04 < FSM BattleRound B04 < Gameplay_B04 < GameplayRound_大水與塗壁流程 < GameplayRoundHandler",
-  "name": "Level 2 Area 4: Encounter B04"
+  "name": "Chapter 2 Area 2 Encounter IV"
  },
  {
   "id": 7300240,
@@ -3116,7 +3116,7 @@
   "vanilla": "None",
   "scene": "Level_2_Area_5_2F_Main",
   "chain": "BattleRound_B05 < FSM BattleRound TriggerCollider < Gameplay_B05 < GameplayRound_戰鬥B05 < GameplayRoundHandler",
-  "name": "Level 2 Area 5 2F: Encounter B05"
+  "name": "Chapter 2 Area 3 Encounter V"
  },
  {
   "id": 7300241,
@@ -3126,7 +3126,7 @@
   "vanilla": "None",
   "scene": "Level_2_Area_5_2F_Main",
   "chain": "BattleRound_B06 < FSM BattleRound TriggerCollider < Gameplay_B06 < GameplayRound_B06與追逐環節 < GameplayRoundHandler",
-  "name": "Level 2 Area 5 2F: Encounter B06"
+  "name": "Chapter 2 Area 3 Encounter VI"
  },
  {
   "id": 7300242,
@@ -3137,7 +3137,7 @@
   "scene": "Level_2_Area_5_Main",
   "chain": "BattleRound_C03 < FSM BattleRound Template < Gameplay_C03 < GameplayRound_C03 < GameplayRoundHandler",
   "optional": true,
-  "name": "Level 2 Area 5: Encounter C03"
+  "name": "Chapter 2 Area 3 Ambush III"
  },
  {
   "id": 7300243,
@@ -3147,7 +3147,7 @@
   "vanilla": "None",
   "scene": "Level_2_Area_6_Main",
   "chain": "BattleRound_B07 < FSM BattleRound < Gameplay_B07 < GameplayRound_B07與離開 < GameplayRoundHandler",
-  "name": "Level 2 Area 6: Encounter B07"
+  "name": "Chapter 2 Area 4 Encounter: Demonic Realm"
  },
  {
   "id": 7300244,
@@ -3158,7 +3158,7 @@
   "scene": "Level_2_Ikai_Part1_Main",
   "chain": "BattleRound_BI01 < FSM BattleRound TriggerCollider < Gameplay_BI01 < GameplayRound_戰鬥BI01與離開 < GameplayRoundHandler",
   "optional": true,
-  "name": "Level 2 Demonic Realm 1: Encounter BI01"
+  "name": "Chapter 2 Demonic Realm 1 Ambush IV"
  },
  {
   "id": 7300245,
@@ -3169,7 +3169,7 @@
   "scene": "Level_2_Ikai_Part1_Main",
   "chain": "BattleRound_C04 < FSM BattleRound TriggerCollider < Gameplay_C04 < GameplayRound_C04 < GameplayRoundHandler",
   "optional": true,
-  "name": "Level 2 Demonic Realm 1: Encounter C04"
+  "name": "Chapter 2 Demonic Realm 1 Encounter VII"
  },
  {
   "id": 7300246,
@@ -3179,7 +3179,7 @@
   "vanilla": "None",
   "scene": "Level_2_MidBoss_Main",
   "chain": "BattleRound",
-  "name": "Level 2 Mid-Boss: Fight"
+  "name": "Chapter 2 Area 3 Assault: The Flower Demon"
  },
  {
   "id": 7300247,
@@ -3189,7 +3189,7 @@
   "vanilla": "None",
   "scene": "Level_3_Area_1_Main",
   "chain": "BattleRound < B01必要戰鬥 < Gameplay_B01 < GameplayRound_戰鬥B01與等待離開 < GameplayRoundHandler",
-  "name": "Level 3 Area 1: Fight"
+  "name": "Chapter 3 Area 1 Encounter I"
  },
  {
   "id": 7300248,
@@ -3199,7 +3199,7 @@
   "vanilla": "None",
   "scene": "Level_3_Area_2_Main",
   "chain": "BattleRound_B02 < FSM BattleRound TriggerCollider < Gameplay_B02 < GameplayRound_戰鬥B02 < GameplayRoundHandler",
-  "name": "Level 3 Area 2: Encounter B02"
+  "name": "Chapter 3 Area 1 Encounter II"
  },
  {
   "id": 7300249,
@@ -3210,7 +3210,7 @@
   "scene": "Level_3_Area_2_Main",
   "chain": "BattleRound_C01 < FSM BattleRound Template < Gameplay_C01 < GameplayRound_C01 < GameplayRoundHandler",
   "optional": true,
-  "name": "Level 3 Area 2: Encounter C01"
+  "name": "Chapter 3 Area 1 Ambush"
  },
  {
   "id": 7300250,
@@ -3220,7 +3220,7 @@
   "vanilla": "None",
   "scene": "Level_3_Area_3_Main",
   "chain": "BattleRound_B03 < FSM BattleRound TriggerCollider < Gameplay_B05 < GameplayRound_戰鬥B05 < GameplayRoundHandler",
-  "name": "Level 3 Area 3: Encounter B03"
+  "name": "Chapter 3 Area 2 Encounter III"
  },
  {
   "id": 7300251,
@@ -3230,7 +3230,7 @@
   "vanilla": "None",
   "scene": "Level_3_Area_5_Main",
   "chain": "BattleRound_B05 < FSM BattleRound TriggerCollider < Gameplay_B05 < GameplayRound_塗壁與戰鬥B05 < GameplayRoundHandler",
-  "name": "Level 3 Area 5: Encounter B05"
+  "name": "Chapter 3 Area 3 Encounter IV"
  },
  {
   "id": 7300252,
@@ -3240,7 +3240,7 @@
   "vanilla": "None",
   "scene": "Level_3_Area_6_Main",
   "chain": "BattleRound_B06 < B06FinalBattle < Gameplay_戰鬥B06 < GameplayRound_開場與戰鬥B06 < GameplayRoundHandler",
-  "name": "Level 3 Area 6: Encounter B06"
+  "name": "Chapter 3 Area 3 Encounter V"
  },
  {
   "id": 7300253,
@@ -3250,7 +3250,7 @@
   "vanilla": "None",
   "scene": "Level_3_Area_7_Main",
   "chain": "BattleRound_B07 < 開場戰鬥 < Gameplay_B07 < GameplayRound_戰鬥B07 < GameplayRoundHandler",
-  "name": "Level 3 Area 7: Encounter B07"
+  "name": "Chapter 3 Area 3 Encounter VI"
  },
  {
   "id": 7300254,
@@ -3261,7 +3261,7 @@
   "scene": "Level_3_Area_7_Main",
   "chain": "BattleRound_FC01 < FSM BattleRound TriggerCollider < Gameplay_Battle_FC01 < GameplayRound_FC01 < ExtraChallengeController_BattleRound_FC01",
   "optional": true,
-  "name": "Level 3 Area 7: Encounter FC01"
+  "name": "Chapter 3 Area 3 Trial I"
  },
  {
   "id": 7300255,
@@ -3272,7 +3272,7 @@
   "scene": "Level_3_Ikai_Part1_Main",
   "chain": "BattleRound < BattleRound_BI01 < Gameplay_BI01 < GameplayRound_戰鬥BI01 < GameplayRoundHandler",
   "optional": true,
-  "name": "Level 3 Demonic Realm 1: Encounter BI01"
+  "name": "Chapter 3 Demonic Realm 1 Encounter: Demonic Realm"
  },
  {
   "id": 7300256,
@@ -3283,7 +3283,9 @@
   "scene": "Level_3_Ikai_Part1_Main",
   "chain": "BattleRound < DungeonRoom < DungeonRoom < Room1 < MechanicDoor",
   "optional": true,
-  "name": "Level 3 Demonic Realm 1: Encounter Room1"
+  "legacy": true,
+  "paid_with": "encounter/Level_3_Ikai_Part1_Main/BI01",
+  "name": "Chapter 3 Demonic Realm 1: Encounter Room1"
  },
  {
   "id": 7300257,
@@ -3294,7 +3296,9 @@
   "scene": "Level_3_Ikai_Part1_Main",
   "chain": "BattleRound < DungeonRoom < DungeonRoom < Room2 < MechanicDoor",
   "optional": true,
-  "name": "Level 3 Demonic Realm 1: Encounter Room2"
+  "legacy": true,
+  "paid_with": "encounter/Level_3_Ikai_Part1_Main/BI01",
+  "name": "Chapter 3 Demonic Realm 1: Encounter Room2"
  },
  {
   "id": 7300258,
@@ -3305,7 +3309,9 @@
   "scene": "Level_3_Ikai_Part1_Main",
   "chain": "BattleRound < DungeonRoom < DungeonRoom < Room3 < MechanicDoor",
   "optional": true,
-  "name": "Level 3 Demonic Realm 1: Encounter Room3"
+  "legacy": true,
+  "paid_with": "encounter/Level_3_Ikai_Part1_Main/BI01",
+  "name": "Chapter 3 Demonic Realm 1: Encounter Room3"
  },
  {
   "id": 7300259,
@@ -3316,7 +3322,9 @@
   "scene": "Level_3_Ikai_Part1_Main",
   "chain": "BattleRound < DungeonRoom < DungeonRoom < Room4 < MechanicDoor",
   "optional": true,
-  "name": "Level 3 Demonic Realm 1: Encounter Room4"
+  "legacy": true,
+  "paid_with": "encounter/Level_3_Ikai_Part1_Main/BI01",
+  "name": "Chapter 3 Demonic Realm 1: Encounter Room4"
  },
  {
   "id": 7300260,
@@ -3327,7 +3335,9 @@
   "scene": "Level_3_Ikai_Part1_Main",
   "chain": "BattleRound < DungeonRoom < DungeonRoom < Room5 < MechanicDoor",
   "optional": true,
-  "name": "Level 3 Demonic Realm 1: Encounter Room5"
+  "legacy": true,
+  "paid_with": "encounter/Level_3_Ikai_Part1_Main/BI01",
+  "name": "Chapter 3 Demonic Realm 1: Encounter Room5"
  },
  {
   "id": 7300261,
@@ -3338,7 +3348,9 @@
   "scene": "Level_3_Ikai_Part1_Main",
   "chain": "BattleRound < DungeonRoom < DungeonRoom < Room6 < MechanicDoor",
   "optional": true,
-  "name": "Level 3 Demonic Realm 1: Encounter Room6"
+  "legacy": true,
+  "paid_with": "encounter/Level_3_Ikai_Part1_Main/BI01",
+  "name": "Chapter 3 Demonic Realm 1: Encounter Room6"
  },
  {
   "id": 7300262,
@@ -3349,7 +3361,9 @@
   "scene": "Level_3_Ikai_Part1_Main",
   "chain": "BattleRound < DungeonRoom < DungeonRoom < Room7 < MechanicDoor",
   "optional": true,
-  "name": "Level 3 Demonic Realm 1: Encounter Room7"
+  "legacy": true,
+  "paid_with": "encounter/Level_3_Ikai_Part1_Main/BI01",
+  "name": "Chapter 3 Demonic Realm 1: Encounter Room7"
  },
  {
   "id": 7300263,
@@ -3360,7 +3374,9 @@
   "scene": "Level_3_Ikai_Part1_Main",
   "chain": "BattleRound < DungeonRoom < DungeonRoom < Room8 < MechanicDoor",
   "optional": true,
-  "name": "Level 3 Demonic Realm 1: Encounter Room8"
+  "legacy": true,
+  "paid_with": "encounter/Level_3_Ikai_Part1_Main/BI01",
+  "name": "Chapter 3 Demonic Realm 1: Encounter Room8"
  },
  {
   "id": 7300264,
@@ -3371,7 +3387,9 @@
   "scene": "Level_3_Ikai_Part1_Main",
   "chain": "BattleRound < DungeonRoom < DungeonRoom < Room9 < MechanicDoor",
   "optional": true,
-  "name": "Level 3 Demonic Realm 1: Encounter Room9"
+  "legacy": true,
+  "paid_with": "encounter/Level_3_Ikai_Part1_Main/BI01",
+  "name": "Chapter 3 Demonic Realm 1: Encounter Room9"
  },
  {
   "id": 7300278,
@@ -3382,7 +3400,7 @@
   "scene": "Level_3_Ikai_Part2_Main",
   "chain": "BattleRound_BI02 < FSM BattleRound < Gameplay_BI01 < GameplayRound_戰鬥BI02 < GameplayRoundHandler",
   "optional": true,
-  "name": "Level 3 Demonic Realm 2: Encounter BI02"
+  "name": "Chapter 3 Demonic Realm 2 Encounter: Demonic Realm"
  },
  {
   "id": 7300279,
@@ -3392,7 +3410,7 @@
   "vanilla": "None",
   "scene": "Level_4_Area_1_Main",
   "chain": "BattleRound_B01 < B01Battle_FSM < Gameplay_B01BattleStart < GameplayRound_廣場事件 < GameplayRoundHandler",
-  "name": "Level 4 Area 1: Encounter B01"
+  "name": "Chapter 4 Area 1 Encounter I"
  },
  {
   "id": 7300280,
@@ -3403,7 +3421,7 @@
   "scene": "Level_4_Area_1_Main",
   "chain": "BattleRound_C01 < C01Battle_FSM < Gameplay_C01Battle < GameplayRound_C01Battle < GameplayRoundHandler",
   "optional": true,
-  "name": "Level 4 Area 1: Encounter C01"
+  "name": "Chapter 4 Area 1 Ambush I"
  },
  {
   "id": 7300281,
@@ -3413,7 +3431,7 @@
   "vanilla": "None",
   "scene": "Level_4_Area_2_Main",
   "chain": "BattleRound_B02 < FSM < Gameplay_B02 < GameplayRound_戰鬥B02 < GameplayRoundHandler",
-  "name": "Level 4 Area 2: Encounter B02"
+  "name": "Chapter 4 Area 1 Encounter II"
  },
  {
   "id": 7300282,
@@ -3423,7 +3441,7 @@
   "vanilla": "None",
   "scene": "Level_4_Area_2_Main",
   "chain": "BattleRound_B03 < FSM < Gameplay_B03 < GameplayRound_戰鬥B03 < GameplayRoundHandler",
-  "name": "Level 4 Area 2: Encounter B03"
+  "name": "Chapter 4 Area 1 Encounter III"
  },
  {
   "id": 7300283,
@@ -3433,7 +3451,7 @@
   "vanilla": "None",
   "scene": "Level_4_Area_3_Main",
   "chain": "BattleRound_B04 < FSM < Gameplay_釣魚Dialog+B04 < GameplayRound_戰鬥B04 < GameplayRoundHandler",
-  "name": "Level 4 Area 3: Encounter B04"
+  "name": "Chapter 4 Area 2 Encounter IV"
  },
  {
   "id": 7300284,
@@ -3443,7 +3461,7 @@
   "vanilla": "None",
   "scene": "Level_4_Area_3_Main",
   "chain": "BattleRound_B05 < Gameplay_路燈後B05 < GameplayRound_戰鬥B05 < GameplayRoundHandler",
-  "name": "Level 4 Area 3: Encounter B05"
+  "name": "Chapter 4 Area 2 Encounter V"
  },
  {
   "id": 7300285,
@@ -3453,7 +3471,7 @@
   "vanilla": "None",
   "scene": "Level_4_Area_3_Main",
   "chain": "BattleRound_B06 < Gameplay_B06 < GameplayRound_線人與逃跑流程 < GameplayRoundHandler",
-  "name": "Level 4 Area 3: Encounter B06"
+  "name": "Chapter 4 Area 2 Encounter VI"
  },
  {
   "id": 7300286,
@@ -3464,7 +3482,7 @@
   "scene": "Level_4_Area_3_Main",
   "chain": "BattleRound_FC02 < FSM BattleRound TriggerCollider < Gameplay_Battle < GameplayRound_EC_L4A3_FC02 < ExtraChallengeController_BattleRound_L4A3_FC02",
   "optional": true,
-  "name": "Level 4 Area 3: Encounter FC02"
+  "name": "Chapter 4 Area 2 Trial II"
  },
  {
   "id": 7300287,
@@ -3474,7 +3492,7 @@
   "vanilla": "None",
   "scene": "Level_4_Area_Arena_Main",
   "chain": "BattleRound_ < FSM L4 Arena BattleRound < Gameplay_Round1 < GameplayRound_武鬥大會 < GameplayRoundHandler",
-  "name": "Level 4 Arena: Encounter Round1"
+  "name": "Chapter 4 Area 3 Inugami Martial Arts Tournament I"
  },
  {
   "id": 7300288,
@@ -3484,7 +3502,7 @@
   "vanilla": "None",
   "scene": "Level_4_Area_Arena_Main",
   "chain": "BattleRound_ < FSM L4 Arena BattleRound < Gameplay_Round2 < GameplayRound_武鬥大會 < GameplayRoundHandler",
-  "name": "Level 4 Arena: Encounter Round2"
+  "name": "Chapter 4 Area 3 Inugami Martial Arts Tournament II"
  },
  {
   "id": 7300289,
@@ -3494,7 +3512,7 @@
   "vanilla": "None",
   "scene": "Level_4_Area_Arena_Main",
   "chain": "BattleRound_ < FSM L4 Arena BattleRound < Gameplay_Round3 < GameplayRound_武鬥大會 < GameplayRoundHandler",
-  "name": "Level 4 Arena: Encounter Round3"
+  "name": "Chapter 4 Area 3 Inugami Martial Arts Tournament III"
  },
  {
   "id": 7300290,
@@ -3504,7 +3522,7 @@
   "vanilla": "None",
   "scene": "Level_4_Area_Arena_Main",
   "chain": "BattleRound_ < FSM L4 Arena BattleRound < Gameplay_Round4 < GameplayRound_武鬥大會 < GameplayRoundHandler",
-  "name": "Level 4 Arena: Encounter Round4"
+  "name": "Chapter 4 Area 3 Inugami Martial Arts Tournament IV"
  },
  {
   "id": 7300291,
@@ -3514,7 +3532,7 @@
   "vanilla": "None",
   "scene": "Level_4_Boss",
   "chain": "BattleRound",
-  "name": "Level 4 Boss: Fight"
+  "name": "Chapter 4 Boss Exorcism: The Twin Watchdogs (Phase 1)"
  },
  {
   "id": 7300292,
@@ -3524,7 +3542,7 @@
   "vanilla": "None",
   "scene": "Level_4_BossPhase2",
   "chain": "BattleRound",
-  "name": "Level 4 Boss (Phase 2): Fight"
+  "name": "Chapter 4 Boss Exorcism: The Twin Watchdogs (Phase 2)"
  },
  {
   "id": 7300293,
@@ -3535,7 +3553,7 @@
   "scene": "Level_4_Ikai_Part1_Main",
   "chain": "BattleRound_BI01 < FSM BattleRound < Gameplay_BI01 < GameplayRound_莉佳AC與戰鬥 < GameplayRoundHandler",
   "optional": true,
-  "name": "Level 4 Demonic Realm 1: Encounter BI01"
+  "name": "Chapter 4 Demonic Realm 1 Encounter: Demonic Realm"
  },
  {
   "id": 7300294,
@@ -3545,7 +3563,7 @@
   "vanilla": "None",
   "scene": "Level_4_Ikai_Part2_Main",
   "chain": "BattleRound_B07 < FSM < Gameplay_必要戰鬥_B07 < GameplayRound_飛船一 < GameplayRoundHandler",
-  "name": "Level 4 Demonic Realm 2: Encounter B07"
+  "name": "Chapter 4 Demonic Realm 2 Encounter VII"
  },
  {
   "id": 7300295,
@@ -3555,7 +3573,7 @@
   "vanilla": "None",
   "scene": "Level_4_Ikai_Part2_Main",
   "chain": "BattleRound_B08 < FSM < Gameplay_必要戰鬥B08 < GameplayRound_飛船二 < GameplayRoundHandler",
-  "name": "Level 4 Demonic Realm 2: Encounter B08"
+  "name": "Chapter 4 Demonic Realm 2 Assault: Shiba The Patrol Captain"
  },
  {
   "id": 7300296,
@@ -3565,7 +3583,7 @@
   "vanilla": "None",
   "scene": "Level_4_Ikai_Part2_Main",
   "chain": "BattleRound_B09 < FSM < Gameplay_雙子戰鬥撐45 < GameplayRound_飛船三 < GameplayRoundHandler",
-  "name": "Level 4 Demonic Realm 2: Encounter B09"
+  "name": "Chapter 4 Demonic Realm 2 Endurance: Shiba Sisters"
  },
  {
   "id": 7300297,
@@ -3575,7 +3593,7 @@
   "vanilla": "None",
   "scene": "Level_5_Area_2_Main",
   "chain": "BattleRound_B01 < FSM BattleRound < Gameplay_B01 < GameplayRound_戰鬥 < GameplayRoundHandler",
-  "name": "Level 5 Area 2: Encounter B01"
+  "name": "Chapter 5 Area 1 Encounter I"
  },
  {
   "id": 7300298,
@@ -3585,7 +3603,7 @@
   "vanilla": "None",
   "scene": "Level_5_Area_4_Main",
   "chain": "BattleRound_B02 < FSM BattleRound TriggerCollider < Gameplay_B02 < GameplayRound_戰鬥B02與離開 < GameplayRoundHandler",
-  "name": "Level 5 Area 4: Encounter B02"
+  "name": "Chapter 5 Area 2 Encounter II"
  },
  {
   "id": 7300299,
@@ -3596,7 +3614,7 @@
   "scene": "Level_5_Area_4_Main",
   "chain": "BattleRound_FC03 < FSM BattleRound TriggerCollider < Gameplay_Battle < GameplayRound_EC_L5A4_FC03 < ExtraChallengeController_BattleRound_L5A4_FC03",
   "optional": true,
-  "name": "Level 5 Area 4: Encounter FC03"
+  "name": "Chapter 5 Area 2 Trial III"
  },
  {
   "id": 7300300,
@@ -3606,7 +3624,7 @@
   "vanilla": "None",
   "scene": "Level_5_Area_5_Main",
   "chain": "BattleRound_B03 < FSM BattleRound < Gameplay_B3 < GameplayRound_戰鬥B03 < GameplayRoundHandler",
-  "name": "Level 5 Area 5: Encounter B03"
+  "name": "Chapter 5 Area 3 Encounter III"
  },
  {
   "id": 7300301,
@@ -3617,7 +3635,7 @@
   "scene": "Level_5_Area_5_Main",
   "chain": "BattleRound_C01 < FSM BattleRound Template < Gameplay_C01 < GameplayRound_C01 < GameplayRoundHandler",
   "optional": true,
-  "name": "Level 5 Area 5: Encounter C01"
+  "name": "Chapter 5 Area 3 Ambush"
  },
  {
   "id": 7300302,
@@ -3627,7 +3645,7 @@
   "vanilla": "None",
   "scene": "Level_5_Boss",
   "chain": "BattleRound",
-  "name": "Level 5 Boss: Fight"
+  "name": "Chapter 5 Boss Exorcism: The Fallen Samurai"
  },
  {
   "id": 7300303,
@@ -3638,7 +3656,7 @@
   "scene": "Level_5_Ikai_Part2_Main",
   "chain": "BattleRound_BI01 < FSM BattleRound TriggerCollider < Gameplay_BI01 < GameplayRound_戰鬥BI01與追頭 < GameplayRoundHandler",
   "optional": true,
-  "name": "Level 5 Demonic Realm 2: Encounter BI01"
+  "name": "Chapter 5 Demonic Realm 2 Encounter: Demonic Realm"
  },
  {
   "id": 7300304,
@@ -3648,7 +3666,7 @@
   "vanilla": "None",
   "scene": "Level_FinalP0_Jinguu_Main",
   "chain": "BattleRound < FSM BattleRound TriggerCollider < Gameplay_必要戰鬥 < GameplayRound_開場與戰鬥 < GameplayRoundHandler",
-  "name": "Climax: Fight"
+  "name": "Climax Assault: ???"
  },
  {
   "id": 7300305,
@@ -3658,7 +3676,7 @@
   "vanilla": "None",
   "scene": "Level_FinalP1_L1_A3_Main",
   "chain": "BattleRound_B02 < FSM BattleRound < Gameplay_B02 < GameplayRound_戰鬥B02 < GameplayRoundHandler",
-  "name": "Chapter 6 (Level 1) Area 3: Encounter B02"
+  "name": "Chapter 6 Demonic Realm Encounter II"
  },
  {
   "id": 7300306,
@@ -3669,7 +3687,7 @@
   "scene": "Level_FinalP1_L1_A3_Main",
   "chain": "BattleRound_FC04 < FSM BattleRound TriggerCollider < Gameplay_Battle < GameplayRound_EC_LFP1L1A3_FC04 < ExtraChallengeController_BattleRound_LFP1L1A3_FC04",
   "optional": true,
-  "name": "Chapter 6 (Level 1) Area 3: Encounter FC04"
+  "name": "Chapter 6 Demonic Realm Trial IV"
  },
  {
   "id": 7300307,
@@ -3679,7 +3697,7 @@
   "vanilla": "None",
   "scene": "Level_FinalP1_L1_Ikai_Main",
   "chain": "BattleRound_B01 < FSM BattleRound B01 < Gameplay_B01必要戰鬥 < GameplayRound_B01 < GameplayRoundHandler",
-  "name": "Chapter 6 (Level 1) Demonic Realm: Encounter B01"
+  "name": "Chapter 6 Demonic Realm Encounter I"
  },
  {
   "id": 7300308,
@@ -3689,7 +3707,7 @@
   "vanilla": "None",
   "scene": "Level_FinalP1_L2Boss_Main",
   "chain": "BattleRound",
-  "name": "Chapter 6 (Level 2) Boss: Fight"
+  "name": "Chapter 6 Boss Reunion: Ling Ling"
  },
  {
   "id": 7300309,
@@ -3699,7 +3717,7 @@
   "vanilla": "None",
   "scene": "Level_FinalP1_L2_A5_Main",
   "chain": "BattleRound < FSM BattleRound < Gameplay_B03 < GameplayRound_黑炎姬戰鬥 < GameplayRoundHandler",
-  "name": "Chapter 6 (Level 2) Area 5: Fight"
+  "name": "Chapter 6 Area 2 Assault: ??? (Part 2)"
  },
  {
   "id": 7300310,
@@ -3709,7 +3727,7 @@
   "vanilla": "None",
   "scene": "Level_FinalP1_L2_A5_Main",
   "chain": "BattleRound_B03 < FSM BattleRound < Gameplay_B03 < GameplayRound_黑炎姬戰鬥 < GameplayRoundHandler",
-  "name": "Chapter 6 (Level 2) Area 5: Encounter B03"
+  "name": "Chapter 6 Area 2 Assault: ??? (Part 1)"
  },
  {
   "id": 7300311,
@@ -3719,7 +3737,7 @@
   "vanilla": "None",
   "scene": "Level_FinalP2_L3Boss_Main",
   "chain": "BattleRound",
-  "name": "Chapter 7 (Level 3) Boss: Fight"
+  "name": "Chapter 7 Boss Reunion: Nozomi"
  },
  {
   "id": 7300312,
@@ -3729,7 +3747,7 @@
   "vanilla": "None",
   "scene": "Level_FinalP2_L3_A5_Main",
   "chain": "BattleRound_B04 < FSM BattleRound TriggerCollider < Gameplay_B04 < GameplayRound_B04 < GameplayRoundHandler",
-  "name": "Chapter 7 (Level 3) Area 5: Encounter B04"
+  "name": "Chapter 7 Area 1 Encounter III"
  },
  {
   "id": 7300313,
@@ -3739,7 +3757,7 @@
   "vanilla": "None",
   "scene": "Level_FinalP2_L3_A5_Main",
   "chain": "BattleRound_B05 < FSM BattleRound TriggerCollider < Gameplay_B05 < GameplayRound_B05 < GameplayRoundHandler",
-  "name": "Chapter 7 (Level 3) Area 5: Encounter B05"
+  "name": "Chapter 7 Area 1 Encounter IV"
  },
  {
   "id": 7300314,
@@ -3750,7 +3768,7 @@
   "scene": "Level_FinalP2_L3_A5_Main",
   "chain": "BattleRound_FC05 < FSM BattleRound TriggerCollider < Gameplay_Battle < GameplayRound_EC_LFP2L3A5_FC05 < ExtraChallengeController_BattleRound_LFP2L3A5_FC05",
   "optional": true,
-  "name": "Chapter 7 (Level 3) Area 5: Encounter FC05"
+  "name": "Chapter 7 Area 1 Trial V"
  },
  {
   "id": 7300315,
@@ -3761,7 +3779,7 @@
   "scene": "Level_FinalP2_L3_A5_Main",
   "chain": "BattleRound_FC06 < FSM BattleRound TriggerCollider < Gameplay_Battle < GameplayRound_EC_LFP2L3A5_FC06 < ExtraChallengeController_BattleRound_LFP2L3A5_FC06",
   "optional": true,
-  "name": "Chapter 7 (Level 3) Area 5: Encounter FC06"
+  "name": "Chapter 7 Area 1 Trial VI"
  },
  {
   "id": 7300316,
@@ -3771,7 +3789,7 @@
   "vanilla": "None",
   "scene": "Level_FinalP2_L4Boss_Phase1_Main",
   "chain": "BattleRound",
-  "name": "Chapter 7 (Level 4) Boss Phase 1: Fight"
+  "name": "Chapter 7 Boss Reunion: Yumiko & Kumiko"
  },
  {
   "id": 7300317,
@@ -3781,7 +3799,7 @@
   "vanilla": "None",
   "scene": "Level_FinalP2_L4Boss_Phase2_Main",
   "chain": "BattleRound",
-  "name": "Chapter 7 (Level 4) Boss Phase 2: Fight"
+  "name": "Chapter 7 Boss First Meeting: Mimiko"
  },
  {
   "id": 7300318,
@@ -3791,7 +3809,7 @@
   "vanilla": "None",
   "scene": "Level_FinalP2_L4_A2_Main",
   "chain": "BattleRound_B06 < FSM BattleRound B06 < Gameplay_B06 < GameplayRound_DE與戰鬥B06 < GameplayRoundHandler",
-  "name": "Chapter 7 (Level 4) Area 2: Encounter B06"
+  "name": "Chapter 7 Area 3 Encounter V"
  },
  {
   "id": 7300319,
@@ -3802,7 +3820,7 @@
   "scene": "Level_FinalP2_L4_A2_Main",
   "chain": "BattleRound_FC07 < FSM BattleRound TriggerCollider < Gameplay_Battle < GameplayRound_EC_LFP2L4A2_FC07 < ExtraChallengeController_BattleRound_LFP2L4A2_FC07",
   "optional": true,
-  "name": "Chapter 7 (Level 4) Area 2: Encounter FC07"
+  "name": "Chapter 7 Area 3 Trial VII"
  },
  {
   "id": 7300320,
@@ -3812,7 +3830,7 @@
   "vanilla": "None",
   "scene": "Level_FinalP2_L4_Ikai_Main",
   "chain": "BattleRound_W1 < FSM BattleRound B07 < Gameplay_B07 < GameplayRound_開場與戰鬥 < GameplayRoundHandler",
-  "name": "Chapter 7 (Level 4) Demonic Realm: Encounter W1"
+  "name": "Chapter 7 Demonic Realm Assault: Dark Homura Hime? (Part 1)"
  },
  {
   "id": 7300321,
@@ -3822,7 +3840,7 @@
   "vanilla": "None",
   "scene": "Level_FinalP2_L4_Ikai_Main",
   "chain": "BattleRound_W2 < FSM BattleRound B07 < Gameplay_B07 < GameplayRound_開場與戰鬥 < GameplayRoundHandler",
-  "name": "Chapter 7 (Level 4) Demonic Realm: Encounter W2"
+  "name": "Chapter 7 Demonic Realm Assault: Dark Homura Hime? (Part 2)"
  },
  {
   "id": 7300322,
@@ -3832,7 +3850,7 @@
   "vanilla": "None",
   "scene": "Level_FinalP3_L5Boss_Main",
   "chain": "BattleRound",
-  "name": "Chapter 8 (Level 5) Boss: Fight"
+  "name": "Chapter 8 Boss Reunion: Mamiya"
  },
  {
   "id": 7300323,
@@ -3842,7 +3860,7 @@
   "vanilla": "None",
   "scene": "Level_FinalP3_L5_A2_Main",
   "chain": "BattleRound",
-  "name": "Chapter 8 (Level 5) Area 2: Fight"
+  "name": "Chapter 8 Area 2 Reunion: Agasa (Phase 1)"
  },
  {
   "id": 7300324,
@@ -3852,7 +3870,7 @@
   "vanilla": "None",
   "scene": "Level_FinalP3_L5_A2_Phase2_Main",
   "chain": "BattleRound",
-  "name": "Chapter 8 (Level 5) Area 2 Phase 2: Fight"
+  "name": "Chapter 8 Area 2 Reunion: Agasa (Phase 2)"
  },
  {
   "id": 7300325,
@@ -3862,7 +3880,7 @@
   "vanilla": "None",
   "scene": "Level_FinalP3_L5_A5_Main",
   "chain": "BattleRound_B09 < FSM BattleRound < Gameplay_B09 < GameplayRound_B09 < GameplayRoundHandler",
-  "name": "Chapter 8 (Level 5) Area 5: Encounter B09"
+  "name": "Chapter 8 Area 3 Encounter VII"
  },
  {
   "id": 7300326,
@@ -3873,7 +3891,7 @@
   "scene": "Level_FinalP3_L5_A5_Main",
   "chain": "BattleRound_FC09 < FSM BattleRound TriggerCollider < Gameplay_Battle < GameplayRound_EC_LFP3L5A5_FC09 < ExtraChallengeController_BattleRound_LFP3L5A5_FC09",
   "optional": true,
-  "name": "Chapter 8 (Level 5) Area 5: Encounter FC09"
+  "name": "Chapter 8 Area 3 Trial IX"
  },
  {
   "id": 7300327,
@@ -3884,7 +3902,7 @@
   "scene": "Level_FinalP3_L5_A5_Main",
   "chain": "BattleRound_FC10 < FSM BattleRound TriggerCollider < Gameplay_Battle < GameplayRound_EC_LFP3L5A5_FC10 < ExtraChallengeController_BattleRound_LFP3L5A5_FC10",
   "optional": true,
-  "name": "Chapter 8 (Level 5) Area 5: Encounter FC10"
+  "name": "Chapter 8 Area 3 Trial X"
  },
  {
   "id": 7300328,
@@ -3894,7 +3912,7 @@
   "vanilla": "None",
   "scene": "Level_FinalP3_L5_Ikai_Main",
   "chain": "BattleRound_B08 < FSM BattleRound TriggerCollider < Gameplay_B08 < GameplayRound_戰鬥B08 < GameplayRoundHandler",
-  "name": "Chapter 8 (Level 5) Demonic Realm: Encounter B08"
+  "name": "Chapter 8 Demonic Realm Encounter VI"
  },
  {
   "id": 7300329,
@@ -3905,7 +3923,7 @@
   "scene": "Level_FinalP3_L5_Ikai_Main",
   "chain": "BattleRound_FC08 < FSM BattleRound TriggerCollider < Gameplay_Battle < GameplayRound_EC_LFP3L5Ikai2_FC08 < ExtraChallengeController_BattleRound_LFP3L5Ikai2_FC08",
   "optional": true,
-  "name": "Chapter 8 (Level 5) Demonic Realm: Encounter FC08"
+  "name": "Chapter 8 Demonic Realm Trial VIII"
  },
  {
   "id": 7300330,
@@ -3915,7 +3933,7 @@
   "vanilla": "None",
   "scene": "Level_FinalP4_Jinguu_Phase1_Main",
   "chain": "BattleRound",
-  "name": "Finale Phase 1: Fight"
+  "name": "Finale Finale: Desire (Phase 1)"
  },
  {
   "id": 7300331,
@@ -3925,7 +3943,7 @@
   "vanilla": "None",
   "scene": "Level_FinalP4_Jinguu_Phase2_Main",
   "chain": "BattleRound",
-  "name": "Finale Phase 2: Fight"
+  "name": "Finale Finale: Desire (Phase 2)"
  },
  {
   "id": 7300332,
@@ -3936,7 +3954,9 @@
   "scene": "Level_3_Ikai_Part2_Main",
   "chain": "BattleRound < DungeonRoom < DungeonRoom < Room 1 < Door",
   "optional": true,
-  "name": "Level 3 Demonic Realm 2: Encounter Room1"
+  "legacy": true,
+  "paid_with": "encounter/Level_3_Ikai_Part2_Main/BI02",
+  "name": "Chapter 3 Demonic Realm 2: Encounter Room1"
  },
  {
   "id": 7300333,
@@ -3947,7 +3967,9 @@
   "scene": "Level_3_Ikai_Part2_Main",
   "chain": "BattleRound < DungeonRoom < DungeonRoom < Room 10 < Door",
   "optional": true,
-  "name": "Level 3 Demonic Realm 2: Encounter Room10"
+  "legacy": true,
+  "paid_with": "encounter/Level_3_Ikai_Part2_Main/BI02",
+  "name": "Chapter 3 Demonic Realm 2: Encounter Room10"
  },
  {
   "id": 7300334,
@@ -3958,7 +3980,9 @@
   "scene": "Level_3_Ikai_Part2_Main",
   "chain": "BattleRound < DungeonRoom < DungeonRoom < Room 11 < Door",
   "optional": true,
-  "name": "Level 3 Demonic Realm 2: Encounter Room11"
+  "legacy": true,
+  "paid_with": "encounter/Level_3_Ikai_Part2_Main/BI02",
+  "name": "Chapter 3 Demonic Realm 2: Encounter Room11"
  },
  {
   "id": 7300335,
@@ -3969,7 +3993,9 @@
   "scene": "Level_3_Ikai_Part2_Main",
   "chain": "BattleRound < DungeonRoom < DungeonRoom < Room 12 < Door",
   "optional": true,
-  "name": "Level 3 Demonic Realm 2: Encounter Room12"
+  "legacy": true,
+  "paid_with": "encounter/Level_3_Ikai_Part2_Main/BI02",
+  "name": "Chapter 3 Demonic Realm 2: Encounter Room12"
  },
  {
   "id": 7300336,
@@ -3980,7 +4006,9 @@
   "scene": "Level_3_Ikai_Part2_Main",
   "chain": "BattleRound < DungeonRoom < DungeonRoom < Room 13 < Door",
   "optional": true,
-  "name": "Level 3 Demonic Realm 2: Encounter Room13"
+  "legacy": true,
+  "paid_with": "encounter/Level_3_Ikai_Part2_Main/BI02",
+  "name": "Chapter 3 Demonic Realm 2: Encounter Room13"
  },
  {
   "id": 7300337,
@@ -3991,7 +4019,9 @@
   "scene": "Level_3_Ikai_Part2_Main",
   "chain": "BattleRound < DungeonRoom < DungeonRoom < Room 2 < Door",
   "optional": true,
-  "name": "Level 3 Demonic Realm 2: Encounter Room2"
+  "legacy": true,
+  "paid_with": "encounter/Level_3_Ikai_Part2_Main/BI02",
+  "name": "Chapter 3 Demonic Realm 2: Encounter Room2"
  },
  {
   "id": 7300338,
@@ -4002,7 +4032,9 @@
   "scene": "Level_3_Ikai_Part2_Main",
   "chain": "BattleRound < DungeonRoom < DungeonRoom < Room 3 < Door",
   "optional": true,
-  "name": "Level 3 Demonic Realm 2: Encounter Room3"
+  "legacy": true,
+  "paid_with": "encounter/Level_3_Ikai_Part2_Main/BI02",
+  "name": "Chapter 3 Demonic Realm 2: Encounter Room3"
  },
  {
   "id": 7300339,
@@ -4013,7 +4045,9 @@
   "scene": "Level_3_Ikai_Part2_Main",
   "chain": "BattleRound < DungeonRoom < DungeonRoom < Room 4 < Door",
   "optional": true,
-  "name": "Level 3 Demonic Realm 2: Encounter Room4"
+  "legacy": true,
+  "paid_with": "encounter/Level_3_Ikai_Part2_Main/BI02",
+  "name": "Chapter 3 Demonic Realm 2: Encounter Room4"
  },
  {
   "id": 7300340,
@@ -4024,7 +4058,9 @@
   "scene": "Level_3_Ikai_Part2_Main",
   "chain": "BattleRound < DungeonRoom < DungeonRoom < Room 5 < Door",
   "optional": true,
-  "name": "Level 3 Demonic Realm 2: Encounter Room5"
+  "legacy": true,
+  "paid_with": "encounter/Level_3_Ikai_Part2_Main/BI02",
+  "name": "Chapter 3 Demonic Realm 2: Encounter Room5"
  },
  {
   "id": 7300341,
@@ -4035,7 +4071,9 @@
   "scene": "Level_3_Ikai_Part2_Main",
   "chain": "BattleRound < DungeonRoom < DungeonRoom < Room 6 < Door",
   "optional": true,
-  "name": "Level 3 Demonic Realm 2: Encounter Room6"
+  "legacy": true,
+  "paid_with": "encounter/Level_3_Ikai_Part2_Main/BI02",
+  "name": "Chapter 3 Demonic Realm 2: Encounter Room6"
  },
  {
   "id": 7300342,
@@ -4046,7 +4084,9 @@
   "scene": "Level_3_Ikai_Part2_Main",
   "chain": "BattleRound < DungeonRoom < DungeonRoom < Room 7 < Door",
   "optional": true,
-  "name": "Level 3 Demonic Realm 2: Encounter Room7"
+  "legacy": true,
+  "paid_with": "encounter/Level_3_Ikai_Part2_Main/BI02",
+  "name": "Chapter 3 Demonic Realm 2: Encounter Room7"
  },
  {
   "id": 7300343,
@@ -4057,7 +4097,9 @@
   "scene": "Level_3_Ikai_Part2_Main",
   "chain": "BattleRound < DungeonRoom < DungeonRoom < Room 8 < Door",
   "optional": true,
-  "name": "Level 3 Demonic Realm 2: Encounter Room8"
+  "legacy": true,
+  "paid_with": "encounter/Level_3_Ikai_Part2_Main/BI02",
+  "name": "Chapter 3 Demonic Realm 2: Encounter Room8"
  },
  {
   "id": 7300344,
@@ -4068,7 +4110,9 @@
   "scene": "Level_3_Ikai_Part2_Main",
   "chain": "BattleRound < DungeonRoom < DungeonRoom < Room 9 < Door",
   "optional": true,
-  "name": "Level 3 Demonic Realm 2: Encounter Room9"
+  "legacy": true,
+  "paid_with": "encounter/Level_3_Ikai_Part2_Main/BI02",
+  "name": "Chapter 3 Demonic Realm 2: Encounter Room9"
  },
  {
   "id": 7300345,
@@ -4077,7 +4121,7 @@
   "region": "Hub",
   "vanilla": "Omamori_Jinguu",
   "chapter": "Level1",
-  "name": "Level 1 Clear Reward (Part 2)"
+  "name": "Chapter 1 Clear Reward (Part 2)"
  },
  {
   "id": 7300346,
@@ -4086,7 +4130,7 @@
   "region": "Level4_Area_4_Entrance",
   "vanilla": "Senbei x3",
   "scene": "Level_4_Area_Arena_Main",
-  "name": "Tournament Reward (Part 2)"
+  "name": "Chapter 4 Inugami Martial Arts Tournament Reward 2"
  },
  {
   "id": 7300347,
@@ -4095,7 +4139,7 @@
   "region": "Level4_Area_4_Entrance",
   "vanilla": "HP Crystal",
   "scene": "Level_4_Area_Arena_Main",
-  "name": "Tournament Reward (Part 3)"
+  "name": "Chapter 4 Inugami Martial Arts Tournament Reward 3"
  },
  {
   "id": 7300348,
@@ -4104,7 +4148,7 @@
   "region": "Level3_Area_5_Entrance",
   "vanilla": "Codex_Note_FinalLevel_ExorcismArts",
   "scene": "Level_3_Area_7_Main",
-  "name": "Level 3 Area 7: Glitched Spirit Trial 01 (Part 2)"
+  "name": "Chapter 3 Area 3 Glitched Spirit Helper Trial I Reward 2"
  },
  {
   "id": 7300349,
@@ -4113,7 +4157,7 @@
   "region": "Level4_Area_3_Entrance",
   "vanilla": "Codex_Note_FinalLevel_Negai",
   "scene": "Level_4_Area_3_Main",
-  "name": "Level 4 Area 3: Glitched Spirit Trial 02 (Part 2)"
+  "name": "Chapter 4 Area 2 Glitched Spirit Helper Trial II Reward 2"
  },
  {
   "id": 7300350,
@@ -4122,7 +4166,7 @@
   "region": "Level5_Area_4_Entrance",
   "vanilla": "Codex_Note_FinalLevel_Demon",
   "scene": "Level_5_Area_4_Main",
-  "name": "Level 5 Area 4: Glitched Spirit Trial 03 (Part 2)"
+  "name": "Chapter 5 Area 2 Glitched Spirit Helper Trial III Reward 2"
  },
  {
   "id": 7300351,
@@ -4131,7 +4175,7 @@
   "region": "LevelFinalP1_L1_Ikai_Entrance",
   "vanilla": "Codex_Note_FinalLevel_Jinguu",
   "scene": "Level_FinalP1_L1_A3_Main",
-  "name": "Chapter 6 (Level 1) Area 3: Glitched Spirit Trial 04 (Part 2)"
+  "name": "Chapter 6 Demonic Realm Glitched Spirit Helper Trial IV Reward 2"
  },
  {
   "id": 7300352,
@@ -4140,7 +4184,7 @@
   "region": "LevelFinalP2_L3_A5_Entrance",
   "vanilla": "Codex_Note_FinalLevel_SomeoneNotes",
   "scene": "Level_FinalP2_L3_A5_Main",
-  "name": "Chapter 7 (Level 3) Area 5: Glitched Spirit Trial 05 (Part 2)"
+  "name": "Chapter 7 Area 1 Glitched Spirit Helper Trial V Reward 2"
  },
  {
   "id": 7300353,
@@ -4149,7 +4193,7 @@
   "region": "LevelFinalP2_L3_A5_Entrance",
   "vanilla": "Codex_Note_FinalLevel_Soul",
   "scene": "Level_FinalP2_L3_A5_Main",
-  "name": "Chapter 7 (Level 3) Area 5: Glitched Spirit Trial 06 (Part 2)"
+  "name": "Chapter 7 Area 1 Glitched Spirit Helper Trial VI Reward 2"
  },
  {
   "id": 7300354,
@@ -4158,7 +4202,7 @@
   "region": "LevelFinalP2_L4_A2_Entrance",
   "vanilla": "Codex_Note_FinalLevel_ObservationRecords2",
   "scene": "Level_FinalP2_L4_A2_Main",
-  "name": "Chapter 7 (Level 4) Area 2: Glitched Spirit Trial 07 (Part 2)"
+  "name": "Chapter 7 Area 3 Glitched Spirit Helper Trial VII Reward 2"
  },
  {
   "id": 7300355,
@@ -4167,7 +4211,7 @@
   "region": "LevelFinalP3_L5_Ikai_Entrance",
   "vanilla": "Codex_Note_FinalLevel_HighPriestess",
   "scene": "Level_FinalP3_L5_Ikai_Main",
-  "name": "Chapter 8 (Level 5) Demonic Realm: Glitched Spirit Trial 08 (Part 2)"
+  "name": "Chapter 8 Demonic Realm Glitched Spirit Helper Trial VIII Reward 2"
  },
  {
   "id": 7300356,
@@ -4176,7 +4220,7 @@
   "region": "LevelFinalP3_L5_A5_Entrance",
   "vanilla": "Codex_Note_FinalLevel_TatteredMissionLogs",
   "scene": "Level_FinalP3_L5_A5_Main",
-  "name": "Chapter 8 (Level 5) Area 5: Glitched Spirit Trial 09 (Part 2)"
+  "name": "Chapter 8 Area 3 Glitched Spirit Helper Trial IX Reward 2"
  },
  {
   "id": 7300357,
@@ -4185,7 +4229,7 @@
   "region": "LevelFinalP3_L5_A5_Entrance",
   "vanilla": "Codex_Note_FinalLevel_Ikai",
   "scene": "Level_FinalP3_L5_A5_Main",
-  "name": "Chapter 8 (Level 5) Area 5: Glitched Spirit Trial 10 (Part 2)"
+  "name": "Chapter 8 Area 3 Glitched Spirit Helper Trial X Reward 2"
  },
  {
   "id": 7300358,

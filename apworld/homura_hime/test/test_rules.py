@@ -52,9 +52,9 @@ class TestRules(HomuraHimeLogicBase):
     def test_the_dash_is_asked_for_at_area_2_not_in_the_demonic_realm(self):
         # Level 1 runs Area 1 -> Demonic Realm -> Areas 2 and 3 -> boss; the gap is at the start of Area 2
         head_chase = self.multiworld.get_location(NAME_OF_KEY["head/Level1"], self.player)
-        demonic_chest = self.multiworld.get_location("Level 1 Demonic Realm 1: Chest 1", self.player)
-        area_2_chest = self.multiworld.get_location("Level 1 Area 2: Chest 1", self.player)
-        boss = self.multiworld.get_location("Level 1 Boss: Fight", self.player)
+        demonic_chest = self.multiworld.get_location("Chapter 1 Demonic Realm 1: Chest 1", self.player)
+        area_2_chest = self.multiworld.get_location("Chapter 1 Area 1: Chest 2", self.player)
+        boss = self.multiworld.get_location("Chapter 1 Boss Exorcism: The Skeleton Girl (Pass 1)", self.player)
         flower = ["Pretty Little Flower"]
         for location in (head_chase, demonic_chest):
             self.assertFalse(location.can_reach(self.state_with([])), f"{location.name} needs the flower")
@@ -72,12 +72,13 @@ class TestRules(HomuraHimeLogicBase):
 
     def test_area_1_chest_and_journal_need_the_flower(self):
         empty, flower = self.state_with([]), self.state_with(["Pretty Little Flower"])
-        for name in ("Level 1 Area 1: Chest 1", "Journal: Level 1 Rural Horror"):
+        for name in ("Chapter 1 Area 1: Chest 1", "Journal: Chapter 1 Rural Horror"):
             self.assertFalse(self.can_reach(name, empty), name)
             self.assertTrue(self.can_reach(name, flower), name)
 
     def test_the_rest_of_area_1_needs_nothing(self):
-        for name in ("Level 1 Area 1: Pretty Little Flower", "Level 1 Area 1: Senbei 1", "Level 1 Area 1: Fight"):
+        for name in ("Chapter 1 Area 1: Pretty Little Flower", "Chapter 1 Area 1: Senbei 1",
+                     "Chapter 1 Area 1 Encounter II"):
             self.assertTrue(self.can_reach(name, self.state_with([])), name)
 
     def test_nurikabe_boot_gate(self):

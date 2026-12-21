@@ -29,7 +29,7 @@ public class ConnectionTests
 
         var missing = 0;
         foreach (var loc in Catalog.AllLocations)
-            if (ScoutCache.Get(loc.Id) == null) missing++;
+            if (!loc.Legacy && ScoutCache.Get(loc.Id) == null) missing++; // a new seed does not have the legacy locations
         Assert.Equal(0, missing, "scouted locations missing");
     }
 

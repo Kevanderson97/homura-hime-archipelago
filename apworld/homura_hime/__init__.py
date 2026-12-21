@@ -98,7 +98,7 @@ PETALS_PER_CHAPTER = 280
 HARUMI_MAX_PETALS = max(loc["petals"] for loc in LOCATIONS if loc["category"] == "harumi")
 MIN_SAKURA_IN_POOL = HARUMI_MAX_PETALS - PETALS_PER_CHAPTER * len(NUMBERED_CHAPTERS)
 
-# Without optional_locations (78 fewer locations, 45 of them fights) the optional fights still pay their Konpeito in the
+# Without optional_locations (56 fewer locations, 23 of them fights) the optional fights still pay their Konpeito in the
 # game, which the logic does not count: at least this much per fight (the amount depends on the rating), so the pool is
 # asked for that much less Konpeito. Where the target still does not fit, the Full Heal / Ultimate Charge filler goes
 # first, then all but FEW_DANGO of the Special Hanami Dango, then all but FEW_TRAPS of each trap, then the Konpeito
@@ -550,7 +550,7 @@ class HomuraHimeWorld(World):
         ladder = KONPEITO_LADDER
         if not self.options.optional_locations:
             # The optional fights still pay their Konpeito in the game, the logic just does not count it, and there are
-            # 78 fewer places for items. So the pool is asked for less, and where that still does not fit the Konpeito
+            # 56 fewer places for items. So the pool is asked for less, and where that still does not fit the Konpeito
             # target, the rest of the filler gives way, one step at a time (see FEWER_LOCATIONS_STEPS).
             fights = sum(1 for loc in LOCATIONS if loc["category"] == "encounter" and is_optional(loc))
             minimum = max(0, minimum - KONPEITO_PER_OPTIONAL_FIGHT * fights)
